@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-11-28T13:14:43Z",
+ "generated": "2026-11-28T15:49:44Z",
  "repo": "Ahmadarjan1/EnigmaPlay-Repo",
  "categories": [
   {
@@ -1174,17 +1174,21 @@
    "id": "ipaudioplus",
    "category": "extensions",
    "name": "IPAudioPlus",
-   "version": "2.6.0",
+   "version": "2.6.1",
    "description": "التعليق الصوتي المباشر للمباريات مع مزامنة تلقائية دقيقة للصورة والصوت، وواجهة جديدة بالكامل",
-   "updated": "10.10.2026",
-   "updated_ts": 1791657301,
+   "updated": "28.11.2026",
+   "updated_ts": 1795880984,
    "status_codes": [
     "Aud",
     "Spo"
    ],
-   "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ipaudioplus/2.6.0/installer.sh",
+   "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ipaudioplus/2.6.1/installer.sh",
    "host": "github",
    "changelog": [
+    [
+     "28.11.2026",
+     "2.6.1 - تحديث تلقائي من مصدر المطوّر (Ahmadarjan1/IPAudioPlus-Releases)"
+    ],
     [
      "10.10.2026",
      "2.6.0 - تحديث تلقائي من مصدر المطوّر (Ahmadarjan1/IPAudioPlus-Releases)"
@@ -1226,7 +1230,7 @@
      "سكربت تثبيت جديد يعمل على كل الصور ولا يحذف النسخة القديمة إذا فشل التثبيت"
     ]
    ],
-   "sha256": "5e9d35528f7363f74ecfbb80a08b33a177b954208d91cd8e30efea234260900c",
+   "sha256": "01670a40549fb68450355ae6279e0066f2e05c3ad7d425fb3b43b015e4c0acc9",
    "restart": true,
    "icon_url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/icons/ipaudioplus.png?v=f84d78d04e",
    "screenshots": [
@@ -1238,14 +1242,14 @@
    "downloads": [
     {
      "type": "sh",
-     "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ipaudioplus/2.6.0/installer.sh",
-     "sha256": "5e9d35528f7363f74ecfbb80a08b33a177b954208d91cd8e30efea234260900c",
+     "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ipaudioplus/2.6.1/installer.sh",
+     "sha256": "01670a40549fb68450355ae6279e0066f2e05c3ad7d425fb3b43b015e4c0acc9",
      "size": 5119,
      "mirrors": [
       {
        "type": "sh",
-       "url": "https://github.com/Ahmadarjan1/EnigmaPlay-Repo/raw/main/files/ipaudioplus/2.6.0/installer.sh",
-       "sha256": "5e9d35528f7363f74ecfbb80a08b33a177b954208d91cd8e30efea234260900c"
+       "url": "https://github.com/Ahmadarjan1/EnigmaPlay-Repo/raw/main/files/ipaudioplus/2.6.1/installer.sh",
+       "sha256": "01670a40549fb68450355ae6279e0066f2e05c3ad7d425fb3b43b015e4c0acc9"
       }
      ]
     }
@@ -6025,6 +6029,6 @@
  "signature": {
   "alg": "ed25519",
   "key": "0081b60cc47292f388c5ea642d350b1becc0cb6b6729e22bc048af78c95b7a61",
-  "sig": "nh2D2Spr4RFWZ72DtWYAibW8OKpUs9ucZNKlWMXOjWU5b6tiXgVtHuWL6km6pD29MQT0/kpZ3W2dS+s/lJ8NDw=="
+  "sig": "uxpws28sjR26VjAuEZxtGjOD5MAvlGdRohcknhiDgNsBS7ZUEEUcp/rhlQrW2zcsRMf40992vrmMsyb/PxAaDw=="
  }
 }

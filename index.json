@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-11-28T15:49:44Z",
+ "generated": "2026-11-28T21:02:39Z",
  "repo": "Ahmadarjan1/EnigmaPlay-Repo",
  "categories": [
   {
@@ -3025,16 +3025,20 @@
    "id": "ciefpsettingst2miabertis",
    "category": "panels",
    "name": "CiefpSettingsT2miAbertis",
-   "version": "3.3",
+   "version": "3.4",
    "description": "بانل تسطيب إضافات",
    "updated": "28.11.2026",
-   "updated_ts": 1795871679,
+   "updated_ts": 1795899753,
    "status_codes": [
     "Pan"
    ],
-   "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ciefpsettingst2miabertis/3.3/installer.sh",
+   "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ciefpsettingst2miabertis/3.4/installer.sh",
    "host": "github",
    "changelog": [
+    [
+     "28.11.2026",
+     "3.4 - تحديث تلقائي من مصدر المطوّر (ciefp/CiefpSettingsT2miAbertis)"
+    ],
     [
      "28.11.2026",
      "3.3 - تحديث تلقائي من مصدر المطوّر (ciefp/CiefpSettingsT2miAbertis)"
@@ -3073,13 +3077,13 @@
    "downloads": [
     {
      "type": "sh",
-     "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ciefpsettingst2miabertis/3.3/installer.sh",
+     "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ciefpsettingst2miabertis/3.4/installer.sh",
      "sha256": "fe36a96848f7aa41feb472ba2e8f4b12693de5e528c6114cbd77243a24a9fdee",
      "size": 3202,
      "mirrors": [
       {
        "type": "sh",
-       "url": "https://github.com/Ahmadarjan1/EnigmaPlay-Repo/raw/main/files/ciefpsettingst2miabertis/3.3/installer.sh",
+       "url": "https://github.com/Ahmadarjan1/EnigmaPlay-Repo/raw/main/files/ciefpsettingst2miabertis/3.4/installer.sh",
        "sha256": "fe36a96848f7aa41feb472ba2e8f4b12693de5e528c6114cbd77243a24a9fdee"
       }
      ]
@@ -6029,6 +6033,6 @@
  "signature": {
   "alg": "ed25519",
   "key": "0081b60cc47292f388c5ea642d350b1becc0cb6b6729e22bc048af78c95b7a61",
-  "sig": "uxpws28sjR26VjAuEZxtGjOD5MAvlGdRohcknhiDgNsBS7ZUEEUcp/rhlQrW2zcsRMf40992vrmMsyb/PxAaDw=="
+  "sig": "VMaU9sWugDM3ckCELPDsJVvY0bR70XA01xFiWvrHrqjtL80ybgLSxIq+vK7ApVIniu6Z8twoiq5SaSjOJLKcAA=="
  }
 }

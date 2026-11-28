@@ -2,7 +2,7 @@
   "id": "ciefpsettingst2miabertis",
   "name": "CiefpSettingsT2miAbertis",
   "category": "panels",
-  "version": "3.3",
+  "version": "3.4",
   "updated": "2026-11-28",
   "description": "بانل تسطيب إضافات",
   "python": [
@@ -17,10 +17,14 @@
   "downloads": [
     {
       "type": "sh",
-      "file": "files/ciefpsettingst2miabertis/3.3/installer.sh"
+      "file": "files/ciefpsettingst2miabertis/3.4/installer.sh"
     }
   ],
   "changelog": [
+    {
+      "date": "2026-11-28",
+      "text": "3.4 - تحديث تلقائي من مصدر المطوّر (ciefp/CiefpSettingsT2miAbertis)"
+    },
     {
       "date": "2026-11-28",
       "text": "3.3 - تحديث تلقائي من مصدر المطوّر (ciefp/CiefpSettingsT2miAbertis)"
@@ -72,5 +76,5 @@
       "description": "CiefpT2MiAbertis - plugin for automatic installation of files for t2mi and abertis channels streamrelay."
     }
   },
-  "updated_at": 1795871679
+  "updated_at": 1795899753
 }

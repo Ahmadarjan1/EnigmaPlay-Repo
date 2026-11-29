@@ -47,7 +47,7 @@
 },
 "gh/Belfagor2005/upload/GitHub_upload_oe2.0.txt": {
 "date": "2026-11-29",
-"sha256": "1b72b6e9ef5a939415e556d2073546c9a5f2fca4cd2eec3fa4c40fdf80431533",
+"sha256": "1dbe27f372549ed9035ce6750bad8fb51f2a3774e2a6606ecf8649c25049b38c",
 "size": 96646
 },
 "gh/Belfagor2005/upload/GitHub_upload_oe2.5.txt": {
@@ -67,7 +67,7 @@
 },
 "gh/Belfagor2005/upload/fill/addons_2024.xml": {
 "date": "2026-11-29",
-"sha256": "2ca9c5453f02f31e905b5c66654cd7c10f11aa6211224370f22af61d3748c3a4",
+"sha256": "7e5498dd6756a67b275e698893194de687fb15a8a7194642f32fbc8c030c2a5f",
 "size": 336984
 },
 "gh/Belfagor2005/upload/fill/info.txt": {
@@ -3319,6 +3319,16 @@
 "date": "2026-11-29",
 "sha256": "c9378408d46ae0e007f58f4064e13cf442ddad49aeffed5833375464952bb403",
 "size": 6728536
+},
+"gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-worldcam_8.0_all.deb": {
+"date": "2026-11-29",
+"sha256": "b11f71ad1b73991e055656bfa27bf1b0ba2ff8f54834bcdd49d815f16d60857e",
+"size": 6434720
+},
+"gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-worldcam_8.0_all.ipk": {
+"date": "2026-11-29",
+"sha256": "fb6a8897e609cc23095636c201b1b2007216cfe86ca9de8b991855dc158f5e57",
+"size": 6728066
 },
 "gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-xcdiamond_1.0_all.deb": {
 "date": "2026-11-28",
@@ -9466,13 +9476,13 @@
 "size": 5103
 }
 },
-"last_run": "2026-11-29 18:03",
+"last_run": "2026-11-29 19:11",
 "pending_uploads": 1,
 "repos": {
 "gh/Belfagor2005/upload": {
 "branch": "main",
 "checked": "2026-11-29",
-"files": 1893,
+"files": 1895,
 "upstream": "ok"
 }
 }

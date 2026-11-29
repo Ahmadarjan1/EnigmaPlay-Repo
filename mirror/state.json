@@ -67,7 +67,7 @@
 },
 "gh/Belfagor2005/upload/fill/addons_2024.xml": {
 "date": "2026-11-29",
-"sha256": "a8384e16396c07ed127a610f233392d1ad758dff8178fe3a862fc3c9faba5c57",
+"sha256": "2ca9c5453f02f31e905b5c66654cd7c10f11aa6211224370f22af61d3748c3a4",
 "size": 336984
 },
 "gh/Belfagor2005/upload/fill/info.txt": {
@@ -2989,6 +2989,11 @@
 "date": "2026-11-29",
 "sha256": "f79f39c5cbae7c49c3c16ee94fa4611d8580620c0224581e06045fbf79d20aba",
 "size": 67520
+},
+"gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-scsearchgt_2.1.4_all.ipk": {
+"date": "2026-11-29",
+"sha256": "c2585448f799f095a3ab90cf403511aa859921d79d842e7785c33ef930a7d5e6",
+"size": 67612
 },
 "gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-searchan_1.0.10_all.ipk": {
 "date": "2026-10-09",
@@ -9461,13 +9466,13 @@
 "size": 5103
 }
 },
-"last_run": "2026-11-29 16:57",
+"last_run": "2026-11-29 18:03",
 "pending_uploads": 1,
 "repos": {
 "gh/Belfagor2005/upload": {
 "branch": "main",
 "checked": "2026-11-29",
-"files": 1892,
+"files": 1893,
 "upstream": "ok"
 }
 }

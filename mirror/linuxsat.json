@@ -1303,6 +1303,12 @@
 },
 {
 "section": "Iptv Tools",
+"name": "Wglocalplayer v.1.0.0 all",
+"type": "ipk",
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-wglocalplayer_1.0.0_all.ipk"
+},
+{
+"section": "Iptv Tools",
 "name": "Zatto v.1.5 all",
 "type": "ipk",
 "url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-zattoo_1.5.1_all.ipk"
@@ -1531,9 +1537,9 @@
 },
 {
 "section": "Lululla Zone OE2.0",
-"name": "Bouquet Updaterv.3.1.0 all",
+"name": "Bouquet Updaterv.3.2.3 all",
 "type": "ipk",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-bouquetupdater_3.1.0_all.ipk"
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-bouquetupdater_3.2.3_dev_all.ipk"
 },
 {
 "section": "Lululla Zone OE2.0",
@@ -1723,9 +1729,9 @@
 },
 {
 "section": "Lululla Zone OE2.0",
-"name": "Scsearch v.1.30.1 all",
+"name": "Scsearchgt v.2.1.3 all",
 "type": "ipk",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-scsearch_1.30.1_pub_all.ipk"
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-scsearchgt_2.1.3_all.ipk"
 },
 {
 "section": "Lululla Zone OE2.0",
@@ -1750,6 +1756,12 @@
 "name": "Stalker Portal Converter v.1.7 all",
 "type": "ipk",
 "url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-stalkerportalconverter_1.7_all.ipk"
+},
+{
+"section": "Lululla Zone OE2.0",
+"name": "Streamproxygt v.2.2.4 all",
+"type": "ipk",
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-streamproxygt_2.2.4_all.ipk"
 },
 {
 "section": "Lululla Zone OE2.0",
@@ -1807,9 +1819,9 @@
 },
 {
 "section": "Lululla Zone OE2.0",
-"name": "World Cam v.7.8 all",
+"name": "World Cam v.7.9 all",
 "type": "ipk",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-worldcam_7.8_all.ipk"
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-worldcam_7.9_all.ipk"
 },
 {
 "section": "Lululla Zone OE2.0",
@@ -2059,9 +2071,9 @@
 },
 {
 "section": "Lululla Zone OE2.2/2.5/2.6",
-"name": "World Cam v.7.8",
+"name": "World Cam v.7.9",
 "type": "deb",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-worldcam_7.8_all.deb"
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-worldcam_7.9_all.deb"
 },
 {
 "section": "Lululla Zone OE2.2/2.5/2.6",

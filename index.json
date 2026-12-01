@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-01T04:13:03Z",
+ "generated": "2026-12-01T20:34:40Z",
  "repo": "Ahmadarjan1/EnigmaPlay-Repo",
  "categories": [
   {
@@ -1311,6 +1311,67 @@
    "i18n": {
     "en": {
      "description": "SimplyCams 1.0 – watch your home cameras on your Enigma2 receiver\n\nSimplyCams shows your IP cameras and DVRs on your Vu+ or other Enigma2 receiver, in a camera grid like a security recorder. Plugin by reali22.\n\n🔗 https://github.com/Ahmed-Mohammed-Abbas/SimplyCams"
+    }
+   }
+  },
+  {
+   "id": "simplysportsbar",
+   "category": "extensions",
+   "name": "SimplySportsBar",
+   "version": "1.3.1",
+   "description": "Meet SimplySportsBar: the new extension of the SimplySports plugin\nSimplySports shows you everything about the matches. SimplySportsBar keeps the scores with you while you watch TV:\na small bar over the picture with live, upcoming and finished matches, and your remote works as usual.\n📺 What it does\n• Live scores with the match minute, half-time and full-time\n• A match timeline under each game: it fills with the minutes, with goals ⚽ and cards 🟨🟥 where they happened\n• Goal animations: a player in the team's colours scores, then celebrates, with \"GOAL! scorer minute\". Also VAR, red cards and the referee's whistles\n• Football, basketball, American football, hockey, baseball and more\n• Hides by itself when you open the channel list, the guide or a menu, and comes back after",
+   "updated": "01.12.2026",
+   "updated_ts": 1796157266,
+   "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/simplysportsbar/1.3.1/enigma2-plugin-extensions-simplysportsbar_1.3.1_all.ipk",
+   "host": "github",
+   "changelog": [
+    [
+     "01.12.2026",
+     "1.3.1 - أول إصدار"
+    ]
+   ],
+   "sha256": "7b583d9211bf2290ff62a91510a1327f309036eee1f1527702ca24af8ffaffa1",
+   "restart": true,
+   "icon_url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/icons/simplysportsbar.png?v=cd27657afd",
+   "screenshots": [
+    "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/screenshots/simplysportsbar/1.jpg?v=777d8e5685",
+    "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/screenshots/simplysportsbar/2.jpg?v=d0beb52dc3"
+   ],
+   "downloads": [
+    {
+     "type": "ipk",
+     "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/simplysportsbar/1.3.1/enigma2-plugin-extensions-simplysportsbar_1.3.1_all.ipk",
+     "sha256": "7b583d9211bf2290ff62a91510a1327f309036eee1f1527702ca24af8ffaffa1",
+     "size": 407418,
+     "mirrors": [
+      {
+       "type": "ipk",
+       "url": "https://github.com/Ahmadarjan1/EnigmaPlay-Repo/raw/main/files/simplysportsbar/1.3.1/enigma2-plugin-extensions-simplysportsbar_1.3.1_all.ipk",
+       "sha256": "7b583d9211bf2290ff62a91510a1327f309036eee1f1527702ca24af8ffaffa1"
+      }
+     ]
+    },
+    {
+     "type": "sh",
+     "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/simplysportsbar/1.3.1/installer.sh",
+     "sha256": "c0cbaa64fbf356da6ed657e81afeccd9ff56cf745cf3683769bf932d90d4ae12",
+     "size": 1109,
+     "mirrors": [
+      {
+       "type": "sh",
+       "url": "https://github.com/Ahmadarjan1/EnigmaPlay-Repo/raw/main/files/simplysportsbar/1.3.1/installer.sh",
+       "sha256": "c0cbaa64fbf356da6ed657e81afeccd9ff56cf745cf3683769bf932d90d4ae12"
+      }
+     ]
+    }
+   ],
+   "python": [
+    "3"
+   ],
+   "author": "reali22",
+   "i18n": {
+    "en": {
+     "description": "🎨 Make it yours\n• Looks inspired by Apple: Liquid Glass, Clear, Tinted, Solid, or a TV scoreboard\n• Dark, light, or automatic (light by day, dark at night), with accent colours to choose from\n• On top, at the bottom, in a corner, or as match cards down the side of the screen\n• 1 to 6 matches at once, in four sizes\n\n🛠️ Tools for beginners and experts\n• Simple settings: a few plain choices, each sets everything at once. Not sure? Press \"Recommended settings\"\n• Advanced settings: every option, from the bar's shape and corners to its colours, text and animations\n• Quick position: move the bar in one press\n• Move and resize with the remote arrows\n• Choose leagues, Refresh scores now, and an Animation demo to see every animation\n• English and Arabic\n• Updates itself from GitHub: a short notice when a new version is out\n\n🤝 Better together with SimplySports\nIf SimplySports is installed, the bar uses the same leagues, favourite teams and language, and takes the scores SimplySports already ha"
     }
    }
   },
@@ -6029,6 +6090,6 @@
  "signature": {
   "alg": "ed25519",
   "key": "0081b60cc47292f388c5ea642d350b1becc0cb6b6729e22bc048af78c95b7a61",
-  "sig": "R/m8DlC3GYs5DZyDQfLcwbSLENxHByqiBNgthTg/TXZnhB0Y642l5+K8oWvLHuL2a2ecu2bXifbCn1ZSBqYTAQ=="
+  "sig": "tUolm8IiaogrtKndBZ6Rgzb0Vd9rlX4kgMAG1/rwTnNTlR0M7vsgOfRxu51FeHIh/gkhpbZzu/k2j6U2T1iiBA=="
  }
 }

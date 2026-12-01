@@ -1,0 +1,41 @@
+{
+  "id": "simplysportsbar",
+  "name": "SimplySportsBar",
+  "category": "extensions",
+  "version": "1.3.1",
+  "updated": "2026-12-01",
+  "updated_at": 1796157266,
+  "description": "Meet SimplySportsBar: the new extension of the SimplySports plugin\nSimplySports shows you everything about the matches. SimplySportsBar keeps the scores with you while you watch TV:\na small bar over the picture with live, upcoming and finished matches, and your remote works as usual.\n📺 What it does\n• Live scores with the match minute, half-time and full-time\n• A match timeline under each game: it fills with the minutes, with goals ⚽ and cards 🟨🟥 where they happened\n• Goal animations: a player in the team's colours scores, then celebrates, with \"GOAL! scorer minute\". Also VAR, red cards and the referee's whistles\n• Football, basketball, American football, hockey, baseball and more\n• Hides by itself when you open the channel list, the guide or a menu, and comes back after",
+  "author": "reali22",
+  "developer": "reali22",
+  "python": [
+    "3"
+  ],
+  "restart": true,
+  "icon": "icons/simplysportsbar.png",
+  "screenshots": [
+    "screenshots/simplysportsbar/1.png",
+    "screenshots/simplysportsbar/2.png"
+  ],
+  "downloads": [
+    {
+      "type": "ipk",
+      "file": "files/simplysportsbar/1.3.1/enigma2-plugin-extensions-simplysportsbar_1.3.1_all.ipk"
+    },
+    {
+      "type": "sh",
+      "file": "files/simplysportsbar/1.3.1/installer.sh"
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-01",
+      "text": "1.3.1 - أول إصدار"
+    }
+  ],
+  "i18n": {
+    "en": {
+      "description": "🎨 Make it yours\n• Looks inspired by Apple: Liquid Glass, Clear, Tinted, Solid, or a TV scoreboard\n• Dark, light, or automatic (light by day, dark at night), with accent colours to choose from\n• On top, at the bottom, in a corner, or as match cards down the side of the screen\n• 1 to 6 matches at once, in four sizes\n\n🛠️ Tools for beginners and experts\n• Simple settings: a few plain choices, each sets everything at once. Not sure? Press \"Recommended settings\"\n• Advanced settings: every option, from the bar's shape and corners to its colours, text and animations\n• Quick position: move the bar in one press\n• Move and resize with the remote arrows\n• Choose leagues, Refresh scores now, and an Animation demo to see every animation\n• English and Arabic\n• Updates itself from GitHub: a short notice when a new version is out\n\n🤝 Better together with SimplySports\nIf SimplySports is installed, the bar uses the same leagues, favourite teams and language, and takes the scores SimplySports already ha"
+    }
+  }
+}

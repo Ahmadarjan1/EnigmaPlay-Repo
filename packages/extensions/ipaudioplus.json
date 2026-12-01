@@ -6,8 +6,8 @@
   "tags": [
     "Spo"
   ],
-  "version": "2.6.1",
-  "updated": "2026-11-28",
+  "version": "2.6.0",
+  "updated": "2026-12-01",
   "description": "التعليق الصوتي المباشر للمباريات مع مزامنة تلقائية دقيقة للصورة والصوت، وواجهة جديدة بالكامل",
   "author": "Ahmad Alarjan",
   "python": [
@@ -25,14 +25,10 @@
   "downloads": [
     {
       "type": "sh",
-      "file": "files/ipaudioplus/2.6.1/installer.sh"
+      "file": "files/ipaudioplus/2.6.0/installer.sh"
     }
   ],
   "changelog": [
-    {
-      "date": "2026-11-28",
-      "text": "2.6.1 - تحديث تلقائي من مصدر المطوّر (Ahmadarjan1/IPAudioPlus-Releases)"
-    },
     {
       "date": "2026-10-10",
       "text": "2.6.0 - تحديث تلقائي من مصدر المطوّر (Ahmadarjan1/IPAudioPlus-Releases)"
@@ -92,5 +88,5 @@
     "version_file": "version.json",
     "version_regex": "\"version\"\\s*:\\s*\"([0-9][0-9.]*)\""
   },
-  "updated_at": 1795880984
+  "updated_at": 1796098339
 }

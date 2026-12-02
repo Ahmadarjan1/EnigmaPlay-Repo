@@ -46,8 +46,8 @@
 "size": 714
 },
 "gh/Belfagor2005/upload/GitHub_upload_oe2.0.txt": {
-"date": "2026-12-01",
-"sha256": "a5c651dac5f35473c31fb826dc3c94128bf47a75a525593f83c153b1557703f0",
+"date": "2026-12-02",
+"sha256": "facbe5208ac0c0d03cc2df8d270f3a4692f07d1a83a86eb673c39365b969332e",
 "size": 96646
 },
 "gh/Belfagor2005/upload/GitHub_upload_oe2.5.txt": {
@@ -66,8 +66,8 @@
 "size": 772
 },
 "gh/Belfagor2005/upload/fill/addons_2024.xml": {
-"date": "2026-12-01",
-"sha256": "1bd6be1a4e3972de7351d3d10c46407f4dccb3c29933adf946d295e89b843a6a",
+"date": "2026-12-02",
+"sha256": "7ca0f71991dcef92311ac893626554ffba89303efa9553d39d50ba9e8681fa55",
 "size": 336984
 },
 "gh/Belfagor2005/upload/fill/info.txt": {
@@ -3340,6 +3340,16 @@
 "sha256": "fb6a8897e609cc23095636c201b1b2007216cfe86ca9de8b991855dc158f5e57",
 "size": 6728066
 },
+"gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-worldcam_8.1_all.deb": {
+"date": "2026-12-02",
+"sha256": "8f5b0d8b314d132b6d8e28d2eab03a95dfaa63df6ed83ebea70b704259190ee2",
+"size": 6434156
+},
+"gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-worldcam_8.1_all.ipk": {
+"date": "2026-12-02",
+"sha256": "d4bcf30dbb7d8d6310a78f86d10eaf6cc938287877c532eb75d17471031ee192",
+"size": 6729582
+},
 "gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-xcdiamond_1.0_all.deb": {
 "date": "2026-11-28",
 "sha256": "5eaa023c81b3f6feb674d0d7404ef4ba2120a67132dec19d39bc61f92f92de30",
@@ -5349,6 +5359,11 @@
 "date": "2026-11-20",
 "sha256": "5a1fe5e1cc799713dd68d93ba33ab190116076b15f0c9944c50082a91e7bdc69",
 "size": 442204
+},
+"gh/Belfagor2005/upload/oe2.0/plugin_iptv/enigma2-plugin-extensions-e2iptvlab_0.1-20261128b_all.ipk": {
+"date": "2026-12-02",
+"sha256": "87a9c5f66e8bd8bcee172e1ed10e17eae82fb1fdd26b12ca30c908ea97aa969b",
+"size": 465620
 },
 "gh/Belfagor2005/upload/oe2.0/plugin_iptv/enigma2-plugin-extensions-e2m3u2bouquet_2.0.12_all.ipk": {
 "date": "2026-10-09",
@@ -9486,13 +9501,13 @@
 "size": 5103
 }
 },
-"last_run": "2026-12-02 14:08",
+"last_run": "2026-12-02 15:15",
 "pending_uploads": 1,
 "repos": {
 "gh/Belfagor2005/upload": {
 "branch": "main",
 "checked": "2026-12-02",
-"files": 1897,
+"files": 1900,
 "upstream": "ok"
 }
 }

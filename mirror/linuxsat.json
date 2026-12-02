@@ -853,9 +853,9 @@
 },
 {
 "section": "Iptv Tools",
-"name": "E2iptvlab v0.1-20261111c all",
+"name": "E2iptvlab v0.1-20261128b all",
 "type": "ipk",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-e2iptvlab_0.1-20261111c_all.ipk"
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-e2iptvlab_0.1-20261128b_all.ipk"
 },
 {
 "section": "Iptv Tools",
@@ -1819,9 +1819,9 @@
 },
 {
 "section": "Lululla Zone OE2.0",
-"name": "World Cam v.8.0 all",
+"name": "World Cam v.8.1 all",
 "type": "ipk",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-worldcam_8.0_all.ipk"
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-worldcam_8.1_all.ipk"
 },
 {
 "section": "Lululla Zone OE2.0",
@@ -2071,9 +2071,9 @@
 },
 {
 "section": "Lululla Zone OE2.2/2.5/2.6",
-"name": "World Cam v.8.0",
+"name": "World Cam v.8.1",
 "type": "deb",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-worldcam_8.0_all.deb"
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-worldcam_8.1_all.deb"
 },
 {
 "section": "Lululla Zone OE2.2/2.5/2.6",

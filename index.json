@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-01T20:34:40Z",
+ "generated": "2026-12-02T18:09:01Z",
  "repo": "Ahmadarjan1/EnigmaPlay-Repo",
  "categories": [
   {
@@ -38,6 +38,12 @@
    "name": "ملفات قنوات",
    "order": 9,
    "color": "#00897b"
+  },
+  {
+   "id": "s905x",
+   "name": "S905X",
+   "order": 15,
+   "color": "#0b8043"
   }
  ],
  "all_categories": [
@@ -124,6 +130,12 @@
    "name": "Novaler",
    "order": 14,
    "color": "#08a8c0"
+  },
+  {
+   "id": "s905x",
+   "name": "S905X",
+   "order": 15,
+   "color": "#0b8043"
   }
  ],
  "items": [
@@ -4240,6 +4252,60 @@
    }
   },
   {
+   "id": "ipaudioplus-s905x",
+   "category": "s905x",
+   "name": "IPAudioPlus",
+   "version": "2.6.1",
+   "description": "IPAudioPlus 2.6.1 لأجهزة S905X (صور Dream Two بايثون 3.14): صوت المعلّق يتبع رفع وخفض وكتم الريموت، ويشتغل مع خدمة dreamaudiod",
+   "updated": "02.12.2026",
+   "status_codes": [
+    "Aud",
+    "Spo"
+   ],
+   "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ipaudioplus-s905x/2.6.1/enigma2-plugin-extensions-ipaudioplus_2.6.1_aarch64_py3.14.ipk",
+   "host": "github",
+   "changelog": [
+    [
+     "02.12.2026",
+     "2.6.1 - مشغل ipa_core 1.0.10 لأجهزة S905X"
+    ]
+   ],
+   "sha256": "a67023ee851c364e9a0067396eebc63d691c30a23afb9ff0c62c1aa1a6260ab7",
+   "restart": true,
+   "icon_url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/icons/ipaudioplus.png?v=f84d78d04e",
+   "screenshots": [
+    "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/screenshots/ipaudioplus/1.jpg?v=0ab8e412fd",
+    "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/screenshots/ipaudioplus/2.jpg?v=2aa7b28b74",
+    "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/screenshots/ipaudioplus/3.jpg?v=fd5e5b6c0f",
+    "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/screenshots/ipaudioplus/4.jpg?v=e8cf0a68fa"
+   ],
+   "downloads": [
+    {
+     "type": "ipk",
+     "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ipaudioplus-s905x/2.6.1/enigma2-plugin-extensions-ipaudioplus_2.6.1_aarch64_py3.14.ipk",
+     "sha256": "a67023ee851c364e9a0067396eebc63d691c30a23afb9ff0c62c1aa1a6260ab7",
+     "size": 12042010,
+     "mirrors": [
+      {
+       "type": "ipk",
+       "url": "https://github.com/Ahmadarjan1/EnigmaPlay-Repo/raw/main/files/ipaudioplus-s905x/2.6.1/enigma2-plugin-extensions-ipaudioplus_2.6.1_aarch64_py3.14.ipk",
+       "sha256": "a67023ee851c364e9a0067396eebc63d691c30a23afb9ff0c62c1aa1a6260ab7"
+      }
+     ]
+    }
+   ],
+   "python": [
+    "3"
+   ],
+   "package": "enigma2-plugin-extensions-ipaudioplus",
+   "author": "Ahmad Alarjan",
+   "i18n": {
+    "en": {
+     "description": "IPAudioPlus 2.6.1 for S905X boxes (Dream Two images, Python 3.14): the commentary follows the remote volume/mute and works with dreamaudiod"
+    }
+   }
+  },
+  {
    "id": "romeh-channels",
    "category": "settings",
    "name": "Channel List by rome7",
@@ -6090,6 +6156,6 @@
  "signature": {
   "alg": "ed25519",
   "key": "0081b60cc47292f388c5ea642d350b1becc0cb6b6729e22bc048af78c95b7a61",
-  "sig": "tUolm8IiaogrtKndBZ6Rgzb0Vd9rlX4kgMAG1/rwTnNTlR0M7vsgOfRxu51FeHIh/gkhpbZzu/k2j6U2T1iiBA=="
+  "sig": "x+ACrU8S7i9sKAGpaEza6WXuUxRVEmcRq+1If8h9bTIS+gmADzMoOZZ7ZYbWbRdirE/KoiAoxjp01suRd3T5Bg=="
  }
 }

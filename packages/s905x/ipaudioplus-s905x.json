@@ -1,0 +1,42 @@
+{
+  "id": "ipaudioplus-s905x",
+  "name": "IPAudioPlus",
+  "category": "s905x",
+  "subcategory": "Aud",
+  "tags": [
+    "Spo"
+  ],
+  "version": "2.6.1",
+  "updated": "2026-12-02",
+  "description": "IPAudioPlus 2.6.1 لأجهزة S905X (صور Dream Two بايثون 3.14): صوت المعلّق يتبع رفع وخفض وكتم الريموت، ويشتغل مع خدمة dreamaudiod",
+  "author": "Ahmad Alarjan",
+  "python": [
+    "3"
+  ],
+  "restart": true,
+  "icon": "icons/ipaudioplus.png",
+  "screenshots": [
+    "screenshots/ipaudioplus/1.jpg",
+    "screenshots/ipaudioplus/2.jpg",
+    "screenshots/ipaudioplus/3.jpg",
+    "screenshots/ipaudioplus/4.jpg"
+  ],
+  "package": "enigma2-plugin-extensions-ipaudioplus",
+  "downloads": [
+    {
+      "type": "ipk",
+      "file": "files/ipaudioplus-s905x/2.6.1/enigma2-plugin-extensions-ipaudioplus_2.6.1_aarch64_py3.14.ipk"
+    }
+  ],
+  "i18n": {
+    "en": {
+      "description": "IPAudioPlus 2.6.1 for S905X boxes (Dream Two images, Python 3.14): the commentary follows the remote volume/mute and works with dreamaudiod"
+    }
+  },
+  "changelog": [
+    {
+      "date": "2026-12-02",
+      "text": "2.6.1 - مشغل ipa_core 1.0.10 لأجهزة S905X"
+    }
+  ]
+}

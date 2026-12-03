@@ -46,8 +46,8 @@
 "size": 714
 },
 "gh/Belfagor2005/upload/GitHub_upload_oe2.0.txt": {
-"date": "2026-12-02",
-"sha256": "facbe5208ac0c0d03cc2df8d270f3a4692f07d1a83a86eb673c39365b969332e",
+"date": "2026-12-03",
+"sha256": "8a16e26db83fc9ff74f6924a7fd8ea80926eee9aea25f003f8e0faa3a8ec7834",
 "size": 96646
 },
 "gh/Belfagor2005/upload/GitHub_upload_oe2.5.txt": {
@@ -67,7 +67,7 @@
 },
 "gh/Belfagor2005/upload/fill/addons_2024.xml": {
 "date": "2026-12-03",
-"sha256": "fefe45061071f7ac4efd7f69b9dd486a6c9cfbffa6f126eabd30d50467bb0d91",
+"sha256": "d37fc1456e706e3b23e7c19903d35371aa8cd58f28df412f80216612f55f200c",
 "size": 337215
 },
 "gh/Belfagor2005/upload/fill/info.txt": {
@@ -3239,6 +3239,16 @@
 "date": "2026-12-01",
 "sha256": "ea981eedb32cd34d49d5227df12e3a25b0082cbd1c9675968bc50172f9259205",
 "size": 11872908
+},
+"gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-vavoo_1.94_all.deb": {
+"date": "2026-12-03",
+"sha256": "4d4cef6e74b8205ce94688d91ba1d0064ef4874a651f448fbbef1e73982a1354",
+"size": 7996624
+},
+"gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-vavoo_1.94_all.ipk": {
+"date": "2026-12-03",
+"sha256": "81f658a61a380fc9db2e7dd9da40c64cf446738c9576241880c3f359370f75f3",
+"size": 12143892
 },
 "gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-wifimanager_1.4_all.deb": {
 "date": "2026-10-09",
@@ -9506,13 +9516,13 @@
 "size": 5103
 }
 },
-"last_run": "2026-12-03 16:13",
+"last_run": "2026-12-03 17:19",
 "pending_uploads": 1,
 "repos": {
 "gh/Belfagor2005/upload": {
 "branch": "main",
 "checked": "2026-12-03",
-"files": 1901,
+"files": 1903,
 "upstream": "ok"
 }
 }

@@ -781,6 +781,12 @@
 },
 {
 "section": "Games Tools",
+"name": "E2games v.0.5.000 all",
+"type": "ipk",
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_game/enigma2-plugin-extensions-e2games_0.5.000_all.ipk"
+},
+{
+"section": "Games Tools",
 "name": "Schiffe v.7.1.1 all",
 "type": "ipk",
 "url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_game/enigma2-plugin-extensions-schiffe_7.1.1_all.ipk"

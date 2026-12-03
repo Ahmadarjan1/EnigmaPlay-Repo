@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-02T18:09:01Z",
+ "generated": "2026-12-03T19:40:26Z",
  "repo": "Ahmadarjan1/EnigmaPlay-Repo",
  "categories": [
   {
@@ -1993,16 +1993,20 @@
    "id": "ciefpeasysetup",
    "category": "panels",
    "name": "CiefpEasySetup",
-   "version": "3.3",
+   "version": "3.4",
    "description": "بانل تسطيب إضافات",
-   "updated": "11.11.2026",
-   "updated_ts": 1794437291,
+   "updated": "03.12.2026",
+   "updated_ts": 1796326817,
    "status_codes": [
     "Pan"
    ],
-   "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ciefpeasysetup/3.3/installer.sh",
+   "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ciefpeasysetup/3.4/installer.sh",
    "host": "github",
    "changelog": [
+    [
+     "03.12.2026",
+     "3.4 - تحديث تلقائي من مصدر المطوّر (ciefp/CiefpEasySetup)"
+    ],
     [
      "11.11.2026",
      "3.3 - تحديث تلقائي من مصدر المطوّر (ciefp/CiefpEasySetup)"
@@ -2037,13 +2041,13 @@
    "downloads": [
     {
      "type": "sh",
-     "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ciefpeasysetup/3.3/installer.sh",
+     "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ciefpeasysetup/3.4/installer.sh",
      "sha256": "f5154f5f55b1478da7cffc5f1c9bc874dc918e6ca93a7d6eb0746f51aa8d6320",
      "size": 2666,
      "mirrors": [
       {
        "type": "sh",
-       "url": "https://github.com/Ahmadarjan1/EnigmaPlay-Repo/raw/main/files/ciefpeasysetup/3.3/installer.sh",
+       "url": "https://github.com/Ahmadarjan1/EnigmaPlay-Repo/raw/main/files/ciefpeasysetup/3.4/installer.sh",
        "sha256": "f5154f5f55b1478da7cffc5f1c9bc874dc918e6ca93a7d6eb0746f51aa8d6320"
       }
      ]
@@ -6156,6 +6160,6 @@
  "signature": {
   "alg": "ed25519",
   "key": "0081b60cc47292f388c5ea642d350b1becc0cb6b6729e22bc048af78c95b7a61",
-  "sig": "x+ACrU8S7i9sKAGpaEza6WXuUxRVEmcRq+1If8h9bTIS+gmADzMoOZZ7ZYbWbRdirE/KoiAoxjp01suRd3T5Bg=="
+  "sig": "qJ+GOZLycm720UNXOVLZXe9Q53GbhL17mskFOK+chn5dmb8sZN7gMab2gTgRtbx1dnXwhSmAFBJcS7mBM7IqCw=="
  }
 }

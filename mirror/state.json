@@ -66,8 +66,8 @@
 "size": 772
 },
 "gh/Belfagor2005/upload/fill/addons_2024.xml": {
-"date": "2026-12-03",
-"sha256": "37fa5ce17cffdcef10c2c4295ac76da8cc1fc16eba5c82b241ebd4badfc09c4e",
+"date": "2026-12-04",
+"sha256": "286ae8689900394a78cdb05170c6816679873545f018afee91c280b5a730b7d4",
 "size": 337211
 },
 "gh/Belfagor2005/upload/fill/info.txt": {
@@ -5275,6 +5275,11 @@
 "sha256": "55e7ae2312d723ab869c7d9c16f7366e4cca148e4f1efb2e97437e40a36ee8d8",
 "size": 2470422
 },
+"gh/Belfagor2005/upload/oe2.0/plugin_game/enigma2-plugin-extensions-e2games_0.6.000_all.ipk": {
+"date": "2026-12-04",
+"sha256": "f58f40ee2dfae84ec0317a388b629ad5e4d0bd9534b13dee158b80346a2cbb39",
+"size": 8065230
+},
 "gh/Belfagor2005/upload/oe2.0/plugin_game/enigma2-plugin-extensions-schiffe_7.1.1_all.ipk": {
 "date": "2026-10-09",
 "sha256": "ae42b890e2b3e9fa98443da4b227816efa1c21e860d5ce02d45370a455834cfe",
@@ -9521,13 +9526,13 @@
 "size": 5103
 }
 },
-"last_run": "2026-12-04 11:01",
+"last_run": "2026-12-04 12:08",
 "pending_uploads": 1,
 "repos": {
 "gh/Belfagor2005/upload": {
 "branch": "main",
 "checked": "2026-12-04",
-"files": 1904,
+"files": 1905,
 "upstream": "ok"
 }
 }

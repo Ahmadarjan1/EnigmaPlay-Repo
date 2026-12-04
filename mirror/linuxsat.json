@@ -6379,6 +6379,12 @@
 },
 {
 "section": "Skins All",
+"name": "FHD Aglare v.9.0 all",
+"type": "ipk",
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skin_All/enigma2-plugin-skins-aglare_9.0_all.ipk"
+},
+{
+"section": "Skins All",
 "name": "FHD satellite-forum-fullhd_1.0 all",
 "type": "ipk",
 "url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skin_All/enigma2-plugin-skin-satellite-forum-fullhd_1.0_all.ipk"
@@ -7243,15 +7249,9 @@
 },
 {
 "section": "Skins Oe Based",
-"name": "FHD COBALT EGAMI 11.11.2025 all",
+"name": "FHD Aglare v.9.0 all",
 "type": "ipk",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-cobaltfhd_EGAMI-11.11.2025_all.ipk"
-},
-{
-"section": "Skins Oe Based",
-"name": "FHD Odreamy v.2.6 all",
-"type": "ipk",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-odreamy-fhd_2.6_all.ipk"
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skin_All/enigma2-plugin-skins-aglare_9.0_all.ipk"
 },
 {
 "section": "Skins Oe Based",
@@ -7264,6 +7264,12 @@
 "name": "FHD Artemis mod.dragon poster-backdrop v.8.5 all",
 "type": "ipk",
 "url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-artemis-mod-dragon_8.5.poster.backdrop_all.ipk"
+},
+{
+"section": "Skins Oe Based",
+"name": "FHD COBALT EGAMI 11.11.2025 all",
+"type": "ipk",
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-cobaltfhd_EGAMI-11.11.2025_all.ipk"
 },
 {
 "section": "Skins Oe Based",
@@ -7351,15 +7357,21 @@
 },
 {
 "section": "Skins Oe Based",
-"name": "FHD Maxy Pro v.1.1 all",
+"name": "FHD Maxy Pro v.1.4 all",
 "type": "ipk",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-maxypro_1.1_all.ipk"
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-maxypro_1.4_all.ipk"
 },
 {
 "section": "Skins Oe Based",
 "name": "FHD Metrix Neo 7S v.2 all",
 "type": "ipk",
 "url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-metrixfhd-neo_V.7s_v2_all.ipk"
+},
+{
+"section": "Skins Oe Based",
+"name": "FHD Odreamy v.2.6 all",
+"type": "ipk",
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-odreamy-fhd_2.6_all.ipk"
 },
 {
 "section": "Skins Oe Based",

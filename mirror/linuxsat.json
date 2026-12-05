@@ -1255,6 +1255,12 @@
 },
 {
 "section": "Iptv Tools",
+"name": "Stream Player all",
+"type": "ipk",
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/stream-player_latest_all.ipk"
+},
+{
+"section": "Iptv Tools",
 "name": "Stream Title Songs v.1.0 all",
 "type": "ipk",
 "url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-streamtitle_1.0_all.ipk"
@@ -2161,9 +2167,9 @@
 },
 {
 "section": "Plugins OE2.2/2.5/2.6",
-"name": "Ajpanel v.10.2.3 all",
+"name": "Ajpanel v.10.8.6 all",
 "type": "deb",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-ajpanel_v10.2.3_all.deb"
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-ajpanel_v10.8.6_all.deb"
 },
 {
 "section": "Plugins OE2.2/2.5/2.6",
@@ -2755,9 +2761,9 @@
 },
 {
 "section": "Plugins OE2.2/2.5/2.6",
-"name": "Panel AIO v.18.0.0 all",
+"name": "Panel AIO v.18.2.1 all",
 "type": "deb",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-panelaio_18.0.0_all.deb"
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-panelaio_18.2.1_all.deb"
 },
 {
 "section": "Plugins OE2.2/2.5/2.6",
@@ -3241,6 +3247,12 @@
 },
 {
 "section": "MultiBoot Tools",
+"name": "Multiboot Selector v.1.14-r0 all",
+"type": "ipk",
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_multiboot/enigma2-plugin-extensions-multibootselector_1.14-r0_all.ipk"
+},
+{
+"section": "MultiBoot Tools",
 "name": "Multiboot Flashonline v.7.1 all",
 "type": "ipk",
 "url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_multiboot/enigma2-plugin-extensions-multiboot-flashonline_7.1_all.ipk"
@@ -3256,18 +3268,6 @@
 "name": "Neoboot v.9.69 vip all",
 "type": "ipk",
 "url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_multiboot/enigma2-plugin-extensions-neoboot_9.69_all.ipk"
-},
-{
-"section": "MultiBoot Tools",
-"name": "Neoboot v.9.65 vip all",
-"type": "ipk",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_multiboot/enigma2-plugin-extensions-neoboot-v9.65-VIP_all.ipk"
-},
-{
-"section": "MultiBoot Tools",
-"name": "Neoboot v.8.05 all",
-"type": "ipk",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_multiboot/enigma2-plugin-extensions-neoboot_8.05_all.ipk"
 },
 {
 "section": "MultiBoot Tools",
@@ -3331,9 +3331,9 @@
 },
 {
 "section": "Panels Addons",
-"name": "Ajpanel v.10.2.3 all",
+"name": "Ajpanel v.10.8.6 all",
 "type": "ipk",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_ppanel/enigma2-plugin-extensions-ajpanel_v10.2.3_all.ipk"
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_ppanel/enigma2-plugin-extensions-ajpanel_v10.8.6_all.ipk"
 },
 {
 "section": "Panels Addons",
@@ -3355,9 +3355,9 @@
 },
 {
 "section": "Panels Addons",
-"name": "Boxpirates Cammanager v.1.9.6-r0 all",
+"name": "Boxpirates Cammanager v.2.3 all",
 "type": "ipk",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_ppanel/enigma2-plugin-extensions-boxpirates-cammanager_1.9.6-r0_all.ipk"
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_ppanel/enigma2-plugin-extensions-boxpirates-cammanager_2.3_all.ipk"
 },
 {
 "section": "Panels Addons",
@@ -3475,9 +3475,9 @@
 },
 {
 "section": "Panels Addons",
-"name": "Panel AIO v.18.0.0 all",
+"name": "Panel AIO v.18.2.1 all",
 "type": "ipk",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_ppanel/enigma2-plugin-extensions-panelaio_18.0.0_all.ipk"
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_ppanel/enigma2-plugin-extensions-panelaio_18.2.1_all.ipk"
 },
 {
 "section": "Panels Addons",
@@ -4573,12 +4573,6 @@
 },
 {
 "section": "Sport Tools",
-"name": "Search Channels v.1.0.1 all",
-"type": "ipk",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_sport/enigma2-plugin-extensions-searchan-dev_1.0.1_all.ipk"
-},
-{
-"section": "Sport Tools",
 "name": "Eurojackpot 201011 all",
 "type": "ipk",
 "url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_sport/enigma2-plugin-extensions-eurojackpot_201011_all.ipk"
@@ -4642,6 +4636,18 @@
 "name": "Kicker 3.6 rc5 all",
 "type": "ipk",
 "url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_sport/enigma2-plugin-extensions-kicker_3.6rc5_all.ipk"
+},
+{
+"section": "Sport Tools",
+"name": "Search Channels v.1.0.1 all",
+"type": "ipk",
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_sport/enigma2-plugin-extensions-searchan-dev_1.0.1_all.ipk"
+},
+{
+"section": "Sport Tools",
+"name": "Simply Score v.1.0 all",
+"type": "ipk",
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_sport/enigma2-plugin-extensions-simplyscores_1.0_all.ipk"
 },
 {
 "section": "Sport Tools",
@@ -6379,9 +6385,9 @@
 },
 {
 "section": "Skins All",
-"name": "FHD Aglare v.9.0 all",
+"name": "FHD Aglare v.9.0.1 all",
 "type": "ipk",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skin_All/enigma2-plugin-skins-aglare_9.0_all.ipk"
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skin_All/enigma2-plugin-skins-aglare_9.0.1_all.ipk"
 },
 {
 "section": "Skins All",

@@ -66,9 +66,9 @@
 "size": 772
 },
 "gh/Belfagor2005/upload/fill/addons_2024.xml": {
-"date": "2026-12-04",
-"sha256": "4544ed8ff58913fa6c64dea591d972029c9b9c70af840948645ed7f704b7397f",
-"size": 337645
+"date": "2026-12-05",
+"sha256": "99644149c014dd1708ce835ffec5758421a72cbc0a02d2b275005b43d6abd208",
+"size": 337867
 },
 "gh/Belfagor2005/upload/fill/info.txt": {
 "date": "2026-10-09",
@@ -134,6 +134,11 @@
 "date": "2026-10-09",
 "sha256": "ec30c71436284ff0d6e9df2a1d390b58a7ada443db7aa8ceb8a6b057c44f7b24",
 "size": 3768820
+},
+"gh/Belfagor2005/upload/oe2.0/Skin_All/enigma2-plugin-skins-aglare_9.0.1_all.ipk": {
+"date": "2026-12-05",
+"sha256": "c7bb912604181d84777a640327f09f29fbac459ce4ae6292a27eb5770263b7db",
+"size": 20379194
 },
 "gh/Belfagor2005/upload/oe2.0/Skin_All/enigma2-plugin-skins-aglare_9.0_all.ipk": {
 "date": "2026-12-04",
@@ -5835,6 +5840,11 @@
 "sha256": "d5db48de33b9f9a5e46db2d90a3607db030966c40574fdf5d8bfaeefe2badfa9",
 "size": 6208102
 },
+"gh/Belfagor2005/upload/oe2.0/plugin_iptv/stream-player_latest_all.ipk": {
+"date": "2026-12-05",
+"sha256": "dd029467dbd2f6ab9b2dc1c3eb5759ab200762d58655c56005b6b8f78ad0abb1",
+"size": 2467360
+},
 "gh/Belfagor2005/upload/oe2.0/plugin_iptv/stream_hunter8_all.ipk": {
 "date": "2026-10-09",
 "sha256": "5aee72b500f418b1b1e09a3695fa4b6efa7767fea9a1e62e2c30cad35fcff391",
@@ -5859,6 +5869,11 @@
 "date": "2026-10-09",
 "sha256": "09eb4f878ca1f27d3840ab83c49f061c4b97744dfce50d075cc06a7195e81a82",
 "size": 264264
+},
+"gh/Belfagor2005/upload/oe2.0/plugin_multiboot/enigma2-plugin-extensions-mohboot_0.8.38_all.ipk": {
+"date": "2026-12-05",
+"sha256": "60fc4b4decce6d67fd08f4b593b2c84330539767f671868674fdeabe78641d37",
+"size": 10587177
 },
 "gh/Belfagor2005/upload/oe2.0/plugin_multiboot/enigma2-plugin-extensions-multiboot-flashonline_7.1_all.ipk": {
 "date": "2026-10-09",
@@ -6005,6 +6020,11 @@
 "sha256": "e9d2735c68565c3f568864ea703b8151127a3b0aa20f273d845a28430c746b64",
 "size": 518872
 },
+"gh/Belfagor2005/upload/oe2.0/plugin_ppanel/enigma2-plugin-extensions-ajpanel_v10.8.6_all.ipk": {
+"date": "2026-12-05",
+"sha256": "b07ec8816d43ba00640e990af0fc5ed2507a4b0ffbeb9d5780dee73b59446daa",
+"size": 541714
+},
 "gh/Belfagor2005/upload/oe2.0/plugin_ppanel/enigma2-plugin-extensions-alternativesoftcammanager_2-git46-a25a9b3-r0.0_all.ipk": {
 "date": "2026-10-09",
 "sha256": "c0ec8e48eb2cad8102caed9ebf1e8f45baa2a8f43801bf70c18e5a47a63e6ced",
@@ -6019,6 +6039,11 @@
 "date": "2026-10-09",
 "sha256": "4481fd6983e07d9125ef544c6f86612c6fb1a6857d9d3753a517b7e63f90c478",
 "size": 1076664
+},
+"gh/Belfagor2005/upload/oe2.0/plugin_ppanel/enigma2-plugin-extensions-boxpirates-cammanager_2.3_all.ipk": {
+"date": "2026-12-05",
+"sha256": "0e0b016d9d66ffc989c1d1835e74c42ab014d6515d69d2fcf518f6bf7135edb1",
+"size": 1851600
 },
 "gh/Belfagor2005/upload/oe2.0/plugin_ppanel/enigma2-plugin-extensions-camcenter_3.0_all.ipk": {
 "date": "2026-10-09",
@@ -6144,6 +6169,11 @@
 "date": "2026-11-13",
 "sha256": "2df6a2df207c9f6fe1e891199b7810d004a30823f46fd0a9339505b3ea7c22c3",
 "size": 428524
+},
+"gh/Belfagor2005/upload/oe2.0/plugin_ppanel/enigma2-plugin-extensions-panelaio_18.2.1_all.ipk": {
+"date": "2026-12-05",
+"sha256": "daea5a21daa8f9d7122b9ecf5bdfb76eba915aa3d791f5486eca53007af73236",
+"size": 8792694
 },
 "gh/Belfagor2005/upload/oe2.0/plugin_ppanel/enigma2-plugin-extensions-s4aupdater_23.05.16.2143_all.ipk": {
 "date": "2026-10-09",
@@ -6749,6 +6779,11 @@
 "date": "2026-10-09",
 "sha256": "c980b79219623eb46de35daba9b06fde6a027875936bf0c86d1f1ae8c9d3b15b",
 "size": 96110
+},
+"gh/Belfagor2005/upload/oe2.0/plugin_sport/enigma2-plugin-extensions-simplyscores_1.0_all.ipk": {
+"date": "2026-12-05",
+"sha256": "f33e0b4be4656dffb1febf493796e0c986fc8f65c85cfb5075c9c0a8a94dce75",
+"size": 147976
 },
 "gh/Belfagor2005/upload/oe2.0/plugin_sport/enigma2-plugin-extensions-sofascore_1.0+git5+fe8ae61-r0_cortexa15hf-neon-vfpv4.ipk": {
 "date": "2026-10-09",
@@ -8515,6 +8550,11 @@
 "sha256": "28ed1d4e0f6eed2b519775eac98990d689d57f1fd52f440b4cf67fee8bbb142b",
 "size": 426964
 },
+"gh/Belfagor2005/upload/oe2.5/varius/enigma2-plugin-extensions-ajpanel_v10.8.6_all.deb": {
+"date": "2026-12-05",
+"sha256": "4ad7d75e19c052f33e157467a6254dc19da7343b8dab749ec24424194879d3b0",
+"size": 445200
+},
 "gh/Belfagor2005/upload/oe2.5/varius/enigma2-plugin-extensions-alternativesoftcammanager_4.0_all.deb": {
 "date": "2026-10-09",
 "sha256": "a5e86b363404fa2ac1708b5dddbd30f671fea3612846ffaef0a2e9d4539064ca",
@@ -9070,6 +9110,11 @@
 "sha256": "9df6bed7b37500254b45b842d8825a0fc70b123a25aff071a8d202d00f1772b0",
 "size": 333826
 },
+"gh/Belfagor2005/upload/oe2.5/varius/enigma2-plugin-extensions-panelaio_18.2.1_all.deb": {
+"date": "2026-12-05",
+"sha256": "4b17c8eb81502832a5c6fbb024904eded2403a7f73bef3550272a449793cc48c",
+"size": 8791262
+},
 "gh/Belfagor2005/upload/oe2.5/varius/enigma2-plugin-extensions-parsatv-1.1-oeOE2.6-all.deb": {
 "date": "2026-10-09",
 "sha256": "5fb45629bf6be6b7fb725d8057c620a239de900bb340f02cf31d0a34ae6c1366",
@@ -9546,13 +9591,13 @@
 "size": 5103
 }
 },
-"last_run": "2026-12-05 09:22",
+"last_run": "2026-12-05 10:29",
 "pending_uploads": 1,
 "repos": {
 "gh/Belfagor2005/upload": {
 "branch": "main",
 "checked": "2026-12-05",
-"files": 1909,
+"files": 1918,
 "upstream": "ok"
 }
 }

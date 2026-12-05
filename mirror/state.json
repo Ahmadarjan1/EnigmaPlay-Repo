@@ -47,7 +47,7 @@
 },
 "gh/Belfagor2005/upload/GitHub_upload_oe2.0.txt": {
 "date": "2026-12-05",
-"sha256": "ff44b115cf05a35cbf6d027d8353d7583e98ef3722fe5a44e5d9228a770c820a",
+"sha256": "50f4bbf3fb8f4b27b47da3e8df3309e9df6f5ed96ad9b890f6741c718b470ec1",
 "size": 96646
 },
 "gh/Belfagor2005/upload/GitHub_upload_oe2.5.txt": {
@@ -67,7 +67,7 @@
 },
 "gh/Belfagor2005/upload/fill/addons_2024.xml": {
 "date": "2026-12-05",
-"sha256": "58ed04174fbc7e7f29b931180598df29cce68d81ada71434e901f4c504312603",
+"sha256": "eea1e98edeab5bd3cf5cafb036e9e1e9c0281007e7550ae1b8cf0edb7e0a1dae",
 "size": 338276
 },
 "gh/Belfagor2005/upload/fill/info.txt": {
@@ -2669,6 +2669,16 @@
 "date": "2026-12-05",
 "sha256": "c359e1b77e099b34e00f51d4c3001e1f8a7439151405d14fd1c2df20e90c3d2e",
 "size": 409360
+},
+"gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-ddrssreader_1.3_all.deb": {
+"date": "2026-12-05",
+"sha256": "365589995fa7ba951e1b35b9f14fa3cf07c04daae2890bd50212bf818bd9f396",
+"size": 365876
+},
+"gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-ddrssreader_1.3_all.ipk": {
+"date": "2026-12-05",
+"sha256": "86c4542c52ff5022b2fae59900ecd83088b5b97631b77b8af13eef306e9b7104",
+"size": 409022
 },
 "gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-famefun_1.0_all.deb": {
 "date": "2026-10-09",
@@ -9621,13 +9631,13 @@
 "size": 5103
 }
 },
-"last_run": "2026-12-05 12:41",
+"last_run": "2026-12-05 13:49",
 "pending_uploads": 1,
 "repos": {
 "gh/Belfagor2005/upload": {
 "branch": "main",
 "checked": "2026-12-05",
-"files": 1924,
+"files": 1926,
 "upstream": "ok"
 }
 }

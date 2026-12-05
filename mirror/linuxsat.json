@@ -1585,9 +1585,9 @@
 },
 {
 "section": "Lululla Zone OE2.0",
-"name": "DD RSS FEEDS v.1.0 all",
+"name": "DD RSS FEEDS v.1.2 all",
 "type": "ipk",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-ddrssreader_1.0_all.ipk"
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-ddrssreader_1.2_all.ipk"
 },
 {
 "section": "Lululla Zone OE2.0",
@@ -1729,9 +1729,9 @@
 },
 {
 "section": "Lululla Zone OE2.0",
-"name": "RSS Reader v.1.14 all",
+"name": "RSS Reader v.1.15 all",
 "type": "ipk",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-rssreader_1.14_all.ipk"
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-rssreader_1.15_all.ipk"
 },
 {
 "section": "Lululla Zone OE2.0",
@@ -1915,9 +1915,9 @@
 },
 {
 "section": "Lululla Zone OE2.2/2.5/2.6",
-"name": "DD RSS Reader v.1.0",
+"name": "DD RSS Reader v.1.2",
 "type": "deb",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-ddrssreader_1.0_all.deb"
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-ddrssreader_1.2_all.deb"
 },
 {
 "section": "Lululla Zone OE2.2/2.5/2.6",
@@ -2029,9 +2029,9 @@
 },
 {
 "section": "Lululla Zone OE2.2/2.5/2.6",
-"name": "RSS Reader v.1.14",
+"name": "RSS Reader v.1.15",
 "type": "deb",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-rssreader_1.14_all.deb"
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-rssreader_1.15_all.deb"
 },
 {
 "section": "Lululla Zone OE2.2/2.5/2.6",
@@ -7450,6 +7450,18 @@
 "name": "FHD Froid v.3.30 all",
 "type": "ipk",
 "url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_OpenAtv/enigma2-plugin-skins-froid_3.30_all.ipk"
+},
+{
+"section": "Skins OPEN ATV - EGAMI",
+"name": "FHD FullNight last all",
+"type": "ipk",
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_OpenAtv/fullnight-fhd.ipk"
+},
+{
+"section": "Skins OPEN ATV - EGAMI",
+"name": "WQHD FullNight last all",
+"type": "ipk",
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_OpenAtv/fullnight-wqhd.ipk"
 },
 {
 "section": "Skins OPEN ATV - EGAMI",

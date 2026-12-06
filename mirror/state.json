@@ -67,8 +67,8 @@
 },
 "gh/Belfagor2005/upload/fill/addons_2024.xml": {
 "date": "2026-12-06",
-"sha256": "7e898b6aeb00554e750612108258f227dc6b548e6053016946dc1b53acbf909f",
-"size": 338276
+"sha256": "afd6045bdee1a6ff6d02e198bfac7081eded0e8bf3c1466aa16a1d98d44a47e1",
+"size": 338499
 },
 "gh/Belfagor2005/upload/fill/info.txt": {
 "date": "2026-10-09",
@@ -7040,6 +7040,11 @@
 "sha256": "c25952f348a9b55af080ba5affced7d64699e5f8cf596390b244256bb74c69b7",
 "size": 40498
 },
+"gh/Belfagor2005/upload/oe2.0/plugin_utility/enigma2-plugin-extensions-dmxcsa_1.2_all.ipk": {
+"date": "2026-12-06",
+"sha256": "a103e6d2d55e3634576b10fc0316f98d2e1a7648a2608a75b060e7fcd0529405",
+"size": 189240
+},
 "gh/Belfagor2005/upload/oe2.0/plugin_utility/enigma2-plugin-extensions-dreamexplorer_7.7_all.ipk": {
 "date": "2026-10-09",
 "sha256": "fdd026a005ac8542034c9ab1f1e354ff96c6c5a6aaaff290f516d92a71eca653",
@@ -9641,13 +9646,13 @@
 "size": 5103
 }
 },
-"last_run": "2026-12-06 13:08",
+"last_run": "2026-12-06 14:15",
 "pending_uploads": 1,
 "repos": {
 "gh/Belfagor2005/upload": {
 "branch": "main",
 "checked": "2026-12-06",
-"files": 1928,
+"files": 1929,
 "upstream": "ok"
 }
 }

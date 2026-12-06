@@ -67,8 +67,8 @@
 },
 "gh/Belfagor2005/upload/fill/addons_2024.xml": {
 "date": "2026-12-06",
-"sha256": "36fd82ec64afec07f6572c87de75f8d4d984b3384dbec5428a4aa56d16776be7",
-"size": 338360
+"sha256": "4b1a114fd05f35453bb3bec26bd9d12cbdb9c19088fb78d7924b62c0cdb44e23",
+"size": 338364
 },
 "gh/Belfagor2005/upload/fill/info.txt": {
 "date": "2026-10-09",
@@ -2739,6 +2739,16 @@
 "date": "2026-10-09",
 "sha256": "e11ee6851795e12f5e8df0b0c974e3dd94951994e595c2a58e94823a26bd03f7",
 "size": 9758706
+},
+"gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-heade2_0.1.0_all.deb": {
+"date": "2026-12-06",
+"sha256": "559a694158aa63567feea1d0e7f3bddc7fcd19553f78da8c0ab0b3df7cc28dab",
+"size": 2572416
+},
+"gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-heade2_0.1.0_all.ipk": {
+"date": "2026-12-06",
+"sha256": "a59384d4c13852aa586b9b6e5f87ce2e205e36cb0222299396baf072949105cc",
+"size": 5886738
 },
 "gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-heavyr_1.0_all.deb": {
 "date": "2026-10-09",
@@ -6090,6 +6100,11 @@
 "sha256": "4481fd6983e07d9125ef544c6f86612c6fb1a6857d9d3753a517b7e63f90c478",
 "size": 1076664
 },
+"gh/Belfagor2005/upload/oe2.0/plugin_ppanel/enigma2-plugin-extensions-boxpirates-cammanager_2.3.1_all.ipk": {
+"date": "2026-12-06",
+"sha256": "0db72f52f1abba41d7ee5aa213df3599758d496dc382ae4e182862107bf9a792",
+"size": 1852642
+},
 "gh/Belfagor2005/upload/oe2.0/plugin_ppanel/enigma2-plugin-extensions-boxpirates-cammanager_2.3_all.ipk": {
 "date": "2026-12-05",
 "sha256": "0e0b016d9d66ffc989c1d1835e74c42ab014d6515d69d2fcf518f6bf7135edb1",
@@ -7119,6 +7134,11 @@
 "date": "2026-10-09",
 "sha256": "450dcc634466123f4ddf4a45f38b2a5f5bcf42d53305330d77f1af016545b877",
 "size": 41892
+},
+"gh/Belfagor2005/upload/oe2.0/plugin_utility/enigma2-plugin-extensions-fritzdect_v2.1.1_all.ipk": {
+"date": "2026-12-06",
+"sha256": "7fb0923f4435e930e3912205394d7b3121077de94076193bc7a9205e0aabcd00",
+"size": 43149
 },
 "gh/Belfagor2005/upload/oe2.0/plugin_utility/enigma2-plugin-extensions-gbipboxclient_1.0+git1+4f133730+4f133730c5-r1_all.ipk": {
 "date": "2026-10-09",
@@ -9656,13 +9676,13 @@
 "size": 5103
 }
 },
-"last_run": "2026-12-06 20:55",
+"last_run": "2026-12-06 22:02",
 "pending_uploads": 1,
 "repos": {
 "gh/Belfagor2005/upload": {
 "branch": "main",
 "checked": "2026-12-06",
-"files": 1931,
+"files": 1935,
 "upstream": "ok"
 }
 }

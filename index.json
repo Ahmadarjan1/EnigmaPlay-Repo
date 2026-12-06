@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-06T08:58:08Z",
+ "generated": "2026-12-06T12:02:38Z",
  "repo": "Ahmadarjan1/EnigmaPlay-Repo",
  "categories": [
   {
@@ -4299,22 +4299,26 @@
    "id": "ipaudioplus-s905x",
    "category": "s905x",
    "name": "IPAudioPlus",
-   "version": "2.6.1",
-   "description": "IPAudioPlus 2.6.1 لأجهزة S905X (صور Dream Two بايثون 3.14): صوت المعلّق يتبع رفع وخفض وكتم الريموت، ويشتغل مع خدمة dreamaudiod",
-   "updated": "02.12.2026",
+   "version": "2.6.3",
+   "description": "IPAudioPlus 2.6.3 لأجهزة S905X (بايثون 3.14): صوت القناة ينكتم بدون إعادة تشغيل القناة، فالصورة ما بتتشنّج ولا بتنط مع صوت المعلّق",
+   "updated": "06.12.2026",
    "status_codes": [
     "Aud",
     "Spo"
    ],
-   "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ipaudioplus-s905x/2.6.1/enigma2-plugin-extensions-ipaudioplus_2.6.1_aarch64_py3.14.ipk",
+   "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ipaudioplus-s905x/2.6.3/enigma2-plugin-extensions-ipaudioplus_2.6.3_aarch64_py3.14.ipk",
    "host": "github",
    "changelog": [
+    [
+     "06.12.2026",
+     "2.6.3 - الصورة ما بتتشنّج مع صوت المعلّق (كتم صوت القناة بدون إعادة تشغيلها)"
+    ],
     [
      "02.12.2026",
      "2.6.1 - مشغل ipa_core 1.0.10 لأجهزة S905X"
     ]
    ],
-   "sha256": "a67023ee851c364e9a0067396eebc63d691c30a23afb9ff0c62c1aa1a6260ab7",
+   "sha256": "b3792bdc571b1b3eb686d92f0727f0636105fb9e76f5fdd71d77b3272d8ace6c",
    "restart": true,
    "icon_url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/icons/ipaudioplus.png?v=f84d78d04e",
    "screenshots": [
@@ -4326,14 +4330,14 @@
    "downloads": [
     {
      "type": "ipk",
-     "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ipaudioplus-s905x/2.6.1/enigma2-plugin-extensions-ipaudioplus_2.6.1_aarch64_py3.14.ipk",
-     "sha256": "a67023ee851c364e9a0067396eebc63d691c30a23afb9ff0c62c1aa1a6260ab7",
-     "size": 12042010,
+     "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ipaudioplus-s905x/2.6.3/enigma2-plugin-extensions-ipaudioplus_2.6.3_aarch64_py3.14.ipk",
+     "sha256": "b3792bdc571b1b3eb686d92f0727f0636105fb9e76f5fdd71d77b3272d8ace6c",
+     "size": 12060010,
      "mirrors": [
       {
        "type": "ipk",
-       "url": "https://github.com/Ahmadarjan1/EnigmaPlay-Repo/raw/main/files/ipaudioplus-s905x/2.6.1/enigma2-plugin-extensions-ipaudioplus_2.6.1_aarch64_py3.14.ipk",
-       "sha256": "a67023ee851c364e9a0067396eebc63d691c30a23afb9ff0c62c1aa1a6260ab7"
+       "url": "https://github.com/Ahmadarjan1/EnigmaPlay-Repo/raw/main/files/ipaudioplus-s905x/2.6.3/enigma2-plugin-extensions-ipaudioplus_2.6.3_aarch64_py3.14.ipk",
+       "sha256": "b3792bdc571b1b3eb686d92f0727f0636105fb9e76f5fdd71d77b3272d8ace6c"
       }
      ]
     }
@@ -4345,7 +4349,7 @@
    "author": "Ahmad Alarjan",
    "i18n": {
     "en": {
-     "description": "IPAudioPlus 2.6.1 for S905X boxes (Dream Two images, Python 3.14): the commentary follows the remote volume/mute and works with dreamaudiod"
+     "description": "IPAudioPlus 2.6.3 for S905X boxes (Python 3.14): the channel audio is muted without restarting the channel, so the picture no longer stutters or jumps with the commentary"
     }
    }
   },
@@ -6200,6 +6204,6 @@
  "signature": {
   "alg": "ed25519",
   "key": "0081b60cc47292f388c5ea642d350b1becc0cb6b6729e22bc048af78c95b7a61",
-  "sig": "gjxxBqdVZaUuOakogLnJO+zHBDlOs8ctEUJdZKrMeeGNZAE97O6CK+0VXAzupL6brFf61oTQ3JPge6ob+R26Bg=="
+  "sig": "ag/cRRayFDkcHTXgfRDEha0Jo936FYMUzhqy7s54vYROEDNbIasNSXYM5ZaC3y4sAZrYBuGwk400nUmNeLoCCQ=="
  }
 }

@@ -3,7 +3,7 @@
   "name": "Ciefpyoutube",
   "category": "iptv",
   "version": "2.5",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "description": "CiefpYoutube - مشغل يوتيوب بنمط \"صندوق الموسيقى\" (Jukebox)، ومشغل كاميرا الويب.",
   "python": [
     "2",
@@ -73,5 +73,5 @@
       "description": "CiefpYoutube - Youtube jukebox player, webcam player"
     }
   },
-  "updated_at": 1796498585
+  "updated_at": 1796519020
 }

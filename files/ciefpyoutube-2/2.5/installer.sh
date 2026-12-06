@@ -2,8 +2,8 @@
 ##setup command=wget -q "--no-check-certificate" https://raw.githubusercontent.com/ciefp/CiefpYouTube/main/installer.sh -O - | /bin/sh
 
 ######### Only This 2 lines to edit with new version ######
-version='2.1'
-changelog='\nAdded yt-dlp nightly install, ffmpeg, nodejs, yt-dlp-ejs and yt-dlp config for FHD/4K support'
+version='2.5'
+changelog='\nAdded HLS Stream playback, Thumbnail previews, Dynamic titles, Live stream support, Clear Cache option, Removed WebCam module, Fixed yt-dlp Python module import.'
 ##############################################################
 
 # Check if we should skip restart (for batch installations)
@@ -58,6 +58,28 @@ install_ffmpeg() {
 	fi
 }
 
+# ============ FALLBACK: yt-dlp preko pip3 ============
+install_ytdlp_python() {
+	echo "[CiefpYouTube] Installing yt-dlp via pip3 (Python module)..."
+	
+	if ! command -v pip3 >/dev/null 2>&1; then
+		if [ "$OSTYPE" = "DreamOs" ]; then
+			apt-get install -y python3-pip
+		else
+			opkg install python3-pip
+		fi
+	fi
+	
+	pip3 install --upgrade yt-dlp
+	
+	if python3 -c "import yt_dlp" >/dev/null 2>&1; then
+		echo "[CiefpYouTube] yt-dlp Python module installed successfully"
+	else
+		echo "[CiefpYouTube] ERROR: Failed to install yt-dlp Python module!"
+		return 1
+	fi
+}
+
 # ============ INSTALACIJA yt-dlp (NIGHTLY sa GitHub-a) ============
 install_ytdlp() {
 	echo "[CiefpYouTube] Installing yt-dlp NIGHTLY from GitHub..."
@@ -79,7 +101,7 @@ install_ytdlp() {
 		-O /usr/bin/yt-dlp
 	
 	if [ ! -s /usr/bin/yt-dlp ]; then
-		echo "[CiefpYouTube] ERROR: Failed to download yt-dlp!"
+		echo "[CiefpYouTube] ERROR: Failed to download yt-dlp binary!"
 		install_ytdlp_python
 		return
 	fi
@@ -89,31 +111,11 @@ install_ytdlp() {
 	# Test da li binary radi
 	if /usr/bin/yt-dlp --version >/dev/null 2>&1; then
 		echo "[CiefpYouTube] yt-dlp nightly installed: $(/usr/bin/yt-dlp --version)"
+		# DODATO: Uvek instaliraj i Python modul za import yt_dlp
+		install_ytdlp_python
 	else
 		echo "[CiefpYouTube] Binary not working, trying Python version..."
 		install_ytdlp_python
-	fi
-}
-
-# ============ FALLBACK: yt-dlp preko pip3 ============
-install_ytdlp_python() {
-	echo "[CiefpYouTube] Installing yt-dlp via pip3 (Python module)..."
-	
-	if ! command -v pip3 >/dev/null 2>&1; then
-		if [ "$OSTYPE" = "DreamOs" ]; then
-			apt-get install -y python3-pip
-		else
-			opkg install python3-pip
-		fi
-	fi
-	
-	pip3 install --upgrade yt-dlp
-	
-	if command -v yt-dlp >/dev/null 2>&1; then
-		echo "[CiefpYouTube] yt-dlp (Python) installed: $(yt-dlp --version)"
-	else
-		echo "[CiefpYouTube] ERROR: All yt-dlp installation methods failed!"
-		return 1
 	fi
 }
 
@@ -265,7 +267,7 @@ echo ""
 # 1. Instaliraj ffmpeg
 install_ffmpeg
 
-# 2. Instaliraj yt-dlp (nightly sa GitHub-a)
+# 2. Instaliraj yt-dlp (nightly sa GitHub-a) + Python modul
 install_ytdlp
 
 # 3. Instaliraj Node.js (ili Deno)
@@ -284,6 +286,7 @@ echo "============================================================="
 echo "     Installation Verification"
 echo "============================================================="
 echo "yt-dlp:     $(yt-dlp --version 2>/dev/null || echo 'NOT FOUND')"
+echo "yt_dlp py:  $(python3 -c 'import yt_dlp; print(yt_dlp.version.__version__)' 2>/dev/null || echo 'NOT FOUND')"
 echo "ffmpeg:     $(ffmpeg -version 2>/dev/null | head -1 | cut -d' ' -f1-3 || echo 'NOT FOUND')"
 echo "node:       $(node --version 2>/dev/null || echo 'NOT FOUND')"
 echo "deno:       $(deno --version 2>/dev/null | head -1 || echo 'NOT FOUND')"
@@ -328,15 +331,15 @@ echo "#########################################################"
 echo "#           CiefpYouTube v$version INSTALLED            #"
 echo "#                                                       #"
 echo "#  Features:                                           #"
-echo "#  - FHD Video Playback                                #"
-echo "#  - Playlists with Mini Skin                          #"
-echo "#  - User/Live Channels                                #"
-echo "#  - Broken Links Log                                  #"
-echo "#  - yt-dlp nightly auto-update                        #"
+echo "#  - HLS Stream Playback (FHD)                         #"
+echo "#  - Thumbnail Previews                                #"
+echo "#  - Dynamic Playlist Titles                           #"
+echo "#  - Live Streams Support                              #"
+echo "#  - Clear Cache Option                                #"
 echo "#                                                       #"
 echo "#  Installed components:                               #"
 echo "#  - ffmpeg (video/audio merging)                      #"
-echo "#  - yt-dlp NIGHTLY (stream extractor)                 #"
+echo "#  - yt-dlp NIGHTLY (stream extractor) + Python module #"
 echo "#  - Node.js/Deno (JavaScript runtime)                 #"
 echo "#  - yt-dlp-ejs (EJS challenge solver)                 #"
 echo "#  - yt-dlp config for FHD/4K                          #"

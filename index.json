@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-05T19:23:13Z",
+ "generated": "2026-12-06T01:03:47Z",
  "repo": "Ahmadarjan1/EnigmaPlay-Repo",
  "categories": [
   {
@@ -1549,8 +1549,8 @@
    "name": "Ciefpyoutube",
    "version": "2.5",
    "description": "CiefpYoutube - مشغل يوتيوب بنمط \"صندوق الموسيقى\" (Jukebox)، ومشغل كاميرا الويب.",
-   "updated": "05.12.2026",
-   "updated_ts": 1796498585,
+   "updated": "06.12.2026",
+   "updated_ts": 1796519020,
    "status_codes": [
     "Ipt"
    ],
@@ -1586,7 +1586,7 @@
      "المصدر: المطوّر ciefp"
     ]
    ],
-   "sha256": "7ff73bbb15c4e65d8676351dc42042b6c84e047553953d6abbcb1e2218a9d7a8",
+   "sha256": "b094d7437087eb6907b992af1e33fd6abe1142c804d1eaf7952ffb1d02e2fb16",
    "restart": true,
    "icon_url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/icons/ciefpyoutube-2.png?v=ba5d9a50b9",
    "screenshots": [
@@ -1596,13 +1596,13 @@
     {
      "type": "sh",
      "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ciefpyoutube-2/2.5/installer.sh",
-     "sha256": "7ff73bbb15c4e65d8676351dc42042b6c84e047553953d6abbcb1e2218a9d7a8",
-     "size": 11359,
+     "sha256": "b094d7437087eb6907b992af1e33fd6abe1142c804d1eaf7952ffb1d02e2fb16",
+     "size": 11654,
      "mirrors": [
       {
        "type": "sh",
        "url": "https://github.com/Ahmadarjan1/EnigmaPlay-Repo/raw/main/files/ciefpyoutube-2/2.5/installer.sh",
-       "sha256": "7ff73bbb15c4e65d8676351dc42042b6c84e047553953d6abbcb1e2218a9d7a8"
+       "sha256": "b094d7437087eb6907b992af1e33fd6abe1142c804d1eaf7952ffb1d02e2fb16"
       }
      ]
     }
@@ -4135,8 +4135,8 @@
    "name": "CiefpYouTube",
    "version": "2.5",
    "description": "بانل تسطيب إضافات",
-   "updated": "05.12.2026",
-   "updated_ts": 1796498592,
+   "updated": "06.12.2026",
+   "updated_ts": 1796519026,
    "status_codes": [
     "Pan"
    ],
@@ -4172,7 +4172,7 @@
      "latest"
     ]
    ],
-   "sha256": "7ff73bbb15c4e65d8676351dc42042b6c84e047553953d6abbcb1e2218a9d7a8",
+   "sha256": "b094d7437087eb6907b992af1e33fd6abe1142c804d1eaf7952ffb1d02e2fb16",
    "restart": true,
    "icon_url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/icons/ciefpyoutube.png?v=ba5d9a50b9",
    "screenshots": [
@@ -4184,13 +4184,13 @@
     {
      "type": "sh",
      "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ciefpyoutube/2.5/installer.sh",
-     "sha256": "7ff73bbb15c4e65d8676351dc42042b6c84e047553953d6abbcb1e2218a9d7a8",
-     "size": 11359,
+     "sha256": "b094d7437087eb6907b992af1e33fd6abe1142c804d1eaf7952ffb1d02e2fb16",
+     "size": 11654,
      "mirrors": [
       {
        "type": "sh",
        "url": "https://github.com/Ahmadarjan1/EnigmaPlay-Repo/raw/main/files/ciefpyoutube/2.5/installer.sh",
-       "sha256": "7ff73bbb15c4e65d8676351dc42042b6c84e047553953d6abbcb1e2218a9d7a8"
+       "sha256": "b094d7437087eb6907b992af1e33fd6abe1142c804d1eaf7952ffb1d02e2fb16"
       }
      ]
     }
@@ -6188,6 +6188,6 @@
  "signature": {
   "alg": "ed25519",
   "key": "0081b60cc47292f388c5ea642d350b1becc0cb6b6729e22bc048af78c95b7a61",
-  "sig": "q2loK1ExBgO3xisOxthcne9RvJoCZsIPout1yWtLxQEj1waU2EQR8/zOO0SGSAwgmuXzJoWVqF2Kf6oUIuVjBg=="
+  "sig": "q4TK7qy+JIx6G9dpUmnPBa3v6G2Ctg+S7kM8khBZ8dPDPlhj5AI7SHg9OJNw7NE8sk6ExzwJGKnTl+/QIWiSCg=="
  }
 }

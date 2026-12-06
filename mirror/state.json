@@ -67,8 +67,8 @@
 },
 "gh/Belfagor2005/upload/fill/addons_2024.xml": {
 "date": "2026-12-06",
-"sha256": "afd6045bdee1a6ff6d02e198bfac7081eded0e8bf3c1466aa16a1d98d44a47e1",
-"size": 338499
+"sha256": "36fd82ec64afec07f6572c87de75f8d4d984b3384dbec5428a4aa56d16776be7",
+"size": 338360
 },
 "gh/Belfagor2005/upload/fill/info.txt": {
 "date": "2026-10-09",
@@ -144,6 +144,11 @@
 "date": "2026-12-04",
 "sha256": "5e894f37fcd4fd99c76c8362ff6d046efe57b2355d9fd2cb380be3e01901b435",
 "size": 20379036
+},
+"gh/Belfagor2005/upload/oe2.0/Skin_All/enigma2-plugin-skins-aglare_9.1.0_all.ipk": {
+"date": "2026-12-06",
+"sha256": "ce5f6ea6fdb824950b700691ea54e4419dcbd27f490fd519bde03d226e9206d4",
+"size": 20759706
 },
 "gh/Belfagor2005/upload/oe2.0/Skin_All/enigma2-plugin-skins-blueberry-fhd_0.3_all.ipk": {
 "date": "2026-10-09",
@@ -7635,6 +7640,11 @@
 "sha256": "a3d0cb7fd8d634868a9c07b4da54934a1f7ba618bb8861239c0c4f4ef6e0be64",
 "size": 3746506
 },
+"gh/Belfagor2005/upload/oe2.0/plugin_weather/enigma2-plugin-extensions-speedytheweather_1.2.9_all.ipk": {
+"date": "2026-12-06",
+"sha256": "2aea43860dfc6b145b76bcff756bed065b0454054fbfe4fc5ade993f9d75b1ee",
+"size": 7185218
+},
 "gh/Belfagor2005/upload/oe2.0/plugin_weather/enigma2-plugin-extensions-theweather-py3_2.6_r0_all.ipk": {
 "date": "2026-10-09",
 "sha256": "5b85ccfa64cf61327916e936d8b55870a7deafe9967a7b99c941db65aeeedba4",
@@ -9646,13 +9656,13 @@
 "size": 5103
 }
 },
-"last_run": "2026-12-06 18:43",
+"last_run": "2026-12-06 19:50",
 "pending_uploads": 1,
 "repos": {
 "gh/Belfagor2005/upload": {
 "branch": "main",
 "checked": "2026-12-06",
-"files": 1929,
+"files": 1931,
 "upstream": "ok"
 }
 }

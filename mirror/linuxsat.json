@@ -5791,15 +5791,15 @@
 },
 {
 "section": "WeatherTools",
-"name": "The Weather v.5.23 all",
+"name": "Speedy The Weather v.1.2.9 all",
 "type": "ipk",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-theweather_5.23_all.ipk"
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-speedytheweather_1.2.9_all.ipk"
 },
 {
 "section": "WeatherTools",
 "name": "The Weather v.5.6 mod. Caught all",
 "type": "ipk",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-theweather_5.6_all.ipk"
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-theweather_5.6_all.ipk"
 },
 {
 "section": "WeatherTools",
@@ -6391,9 +6391,9 @@
 },
 {
 "section": "Skins All",
-"name": "FHD Aglare v.9.0.1 all",
+"name": "FHD Aglare v.9.1.0 all",
 "type": "ipk",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skin_All/enigma2-plugin-skins-aglare_9.0.1_all.ipk"
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skin_All/enigma2-plugin-skins-aglare_9.1.0_all.ipk"
 },
 {
 "section": "Skins All",

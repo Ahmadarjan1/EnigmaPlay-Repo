@@ -2,8 +2,8 @@
   "id": "ciefptitlovibrowser",
   "name": "CiefpTitloviBrowser",
   "category": "panels",
-  "version": "1.0",
-  "updated": "2026-10-13",
+  "version": "1.1",
+  "updated": "2026-12-06",
   "description": "بانل تسطيب إضافات",
   "python": [
     "2",
@@ -20,10 +20,14 @@
   "downloads": [
     {
       "type": "sh",
-      "file": "files/ciefptitlovibrowser/1.0/installer.sh"
+      "file": "files/ciefptitlovibrowser/1.1/installer.sh"
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-06",
+      "text": "1.1 - تحديث تلقائي من مصدر المطوّر (ciefp/TitloviBrowser)"
+    },
     {
       "date": "2026-10-10",
       "text": "1.0 - تحديث تلقائي من مصدر المطوّر (ciefp/TitloviBrowser)"
@@ -51,7 +55,7 @@
     "version_file": "usr/lib/enigma2/python/Plugins/Extensions/TitloviBrowser/plugin.py",
     "version_regex": "(?i)(?:version\\s*[=:]\\s*[\"']?v?|\\bv)([0-9]+\\.[0-9]+(?:\\.[0-9]+)?)\\b"
   },
-  "updated_at": 1791919441,
+  "updated_at": 1796547484,
   "author": "ciefp",
   "developer": "ciefp",
   "telnet": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/ciefp/TitloviBrowser/main/installer.sh -O - | /bin/sh",

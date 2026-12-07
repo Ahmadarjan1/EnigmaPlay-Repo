@@ -2,8 +2,8 @@
   "id": "ciefpyoutube-2",
   "name": "Ciefpyoutube",
   "category": "iptv",
-  "version": "2.6",
-  "updated": "2026-12-06",
+  "version": "2.8",
+  "updated": "2026-12-07",
   "description": "CiefpYoutube - مشغل يوتيوب بنمط \"صندوق الموسيقى\" (Jukebox)، ومشغل كاميرا الويب.",
   "python": [
     "2",
@@ -17,10 +17,14 @@
   "downloads": [
     {
       "type": "sh",
-      "file": "files/ciefpyoutube-2/2.6/installer.sh"
+      "file": "files/ciefpyoutube-2/2.8/installer.sh"
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-07",
+      "text": "2.8 - تحديث تلقائي من مصدر المطوّر (ciefp/CiefpYouTube)"
+    },
     {
       "date": "2026-12-06",
       "text": "2.6 - تحديث تلقائي من مصدر المطوّر (ciefp/CiefpYouTube)"
@@ -77,5 +81,5 @@
       "description": "CiefpYoutube - Youtube jukebox player, webcam player"
     }
   },
-  "updated_at": 1796547475
+  "updated_at": 1796687556
 }

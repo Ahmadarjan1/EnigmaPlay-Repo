@@ -66,9 +66,9 @@
 "size": 772
 },
 "gh/Belfagor2005/upload/fill/addons_2024.xml": {
-"date": "2026-12-07",
-"sha256": "860b94515fc91daa37cc3b313cbc627866d2e4126eedc83cc885f91757825f7d",
-"size": 339000
+"date": "2026-12-08",
+"sha256": "9de8e95b2b6dd18b1ac466865e117816d555141d0786b025814f3ba4b1a96151",
+"size": 339255
 },
 "gh/Belfagor2005/upload/fill/info.txt": {
 "date": "2026-10-09",
@@ -5830,6 +5830,16 @@
 "sha256": "38425b2c4c0b2587c8c13e629c830b885b7d8b8028e6a3dc5865679d9349ef67",
 "size": 18403714
 },
+"gh/Belfagor2005/upload/oe2.0/plugin_iptv/enigma2-plugin-extensions-tivimatee2_1.0.51_all.ipk": {
+"date": "2026-12-08",
+"sha256": "42053b92e942ad89aac4e05feb99fe6ff176ab7953f018477ebcf65eabf8d257",
+"size": 21444246
+},
+"gh/Belfagor2005/upload/oe2.0/plugin_iptv/enigma2-plugin-extensions-tivimatemanager_1.0.0-beta5_all.ipk": {
+"date": "2026-12-08",
+"sha256": "e18168f79fb1b7e7f8383c21b84b07f0d61d788d80ce10f44bbe169bde7f3977",
+"size": 616678
+},
 "gh/Belfagor2005/upload/oe2.0/plugin_iptv/enigma2-plugin-extensions-torrentplayer_1.1_all.ipk": {
 "date": "2026-10-09",
 "sha256": "a09be8dde6c172a1589eff805ef679b71e46e9666fe506744530bf2e179dabc3",
@@ -6814,6 +6824,11 @@
 "date": "2026-12-07",
 "sha256": "d9d0b806562b45e6d26e709c54b21e54d600bdbfd5156796c0580ded54a8e9b8",
 "size": 1753596
+},
+"gh/Belfagor2005/upload/oe2.0/plugin_sport/TiviSport_1.0.6_all.ipk": {
+"date": "2026-12-08",
+"sha256": "d5c0546c07aca63fec72ff9b33417862b25f4fc16778527ba6dff069f3e4ee66",
+"size": 1755698
 },
 "gh/Belfagor2005/upload/oe2.0/plugin_sport/enigma2-plugin-extensions-eurojackpot_201011_all.ipk": {
 "date": "2026-10-09",
@@ -9711,13 +9726,13 @@
 "size": 5103
 }
 },
-"last_run": "2026-12-08 16:41",
+"last_run": "2026-12-08 17:51",
 "pending_uploads": 1,
 "repos": {
 "gh/Belfagor2005/upload": {
 "branch": "main",
 "checked": "2026-12-08",
-"files": 1942,
+"files": 1945,
 "upstream": "ok"
 }
 }

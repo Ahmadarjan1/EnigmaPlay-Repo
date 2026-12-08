@@ -1267,9 +1267,15 @@
 },
 {
 "section": "Iptv Tools",
-"name": "TiviMateE2 v.1.037 all",
+"name": "TiviMateE2 v.1.051 all",
 "type": "ipk",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-tivimatee2_1.0.37_all.ipk"
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-tivimatee2_1.0.51_all.ipk"
+},
+{
+"section": "Iptv Tools",
+"name": "Tivimatemanager v.1.0.0-beta5 all",
+"type": "ipk",
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-tivimatemanager_1.0.0-beta5_all.ipk"
 },
 {
 "section": "Iptv Tools",
@@ -4693,9 +4699,9 @@
 },
 {
 "section": "Sport Tools",
-"name": "TiviSport v.1.5-r0 all",
+"name": "TiviSport v.1.6-r0 all",
 "type": "ipk",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_sport/TiviSport_1.0.5_all.ipk"
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_sport/TiviSport_1.0.6_all.ipk"
 },
 {
 "section": "Sport Tools",

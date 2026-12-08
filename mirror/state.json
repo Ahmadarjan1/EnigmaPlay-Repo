@@ -67,7 +67,7 @@
 },
 "gh/Belfagor2005/upload/fill/addons_2024.xml": {
 "date": "2026-12-08",
-"sha256": "9de8e95b2b6dd18b1ac466865e117816d555141d0786b025814f3ba4b1a96151",
+"sha256": "0f3c66d11844eb4af82d1bcb5676591dc4eebc66cb0c0fceed753f6bcdb8cd15",
 "size": 339255
 },
 "gh/Belfagor2005/upload/fill/info.txt": {
@@ -5390,6 +5390,11 @@
 "sha256": "f58f40ee2dfae84ec0317a388b629ad5e4d0bd9534b13dee158b80346a2cbb39",
 "size": 8065230
 },
+"gh/Belfagor2005/upload/oe2.0/plugin_game/enigma2-plugin-extensions-e2games_0.7.000_all.ipk": {
+"date": "2026-12-08",
+"sha256": "51abf63d61132fbeaa6ad985db9866c82d6cb9c801a24466334563971880659d",
+"size": 6972268
+},
 "gh/Belfagor2005/upload/oe2.0/plugin_game/enigma2-plugin-extensions-schiffe_7.1.1_all.ipk": {
 "date": "2026-10-09",
 "sha256": "ae42b890e2b3e9fa98443da4b227816efa1c21e860d5ce02d45370a455834cfe",
@@ -6236,9 +6241,9 @@
 "size": 16213702
 },
 "gh/Belfagor2005/upload/oe2.0/plugin_ppanel/enigma2-plugin-extensions-linuxsat-panel_3.0.9_all.ipk": {
-"date": "2026-11-20",
-"sha256": "35e7e4ab34cf77b98f5288413d346246faadacbed76ebdbff83a796192f03359",
-"size": 16412296
+"date": "2026-12-08",
+"sha256": "cbb5ae9de8a340575a7b44f34b83e4a5a4b0c6114958ae9bfea9c9cc8e7e8613",
+"size": 16581912
 },
 "gh/Belfagor2005/upload/oe2.0/plugin_ppanel/enigma2-plugin-extensions-magicpanel_v5_all.ipk": {
 "date": "2026-10-09",
@@ -9726,13 +9731,13 @@
 "size": 5103
 }
 },
-"last_run": "2026-12-08 18:59",
+"last_run": "2026-12-08 20:05",
 "pending_uploads": 1,
 "repos": {
 "gh/Belfagor2005/upload": {
 "branch": "main",
 "checked": "2026-12-08",
-"files": 1945,
+"files": 1946,
 "upstream": "ok"
 }
 }

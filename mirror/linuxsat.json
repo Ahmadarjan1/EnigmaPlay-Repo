@@ -3073,9 +3073,9 @@
 },
 {
 "section": "Plugins OE2.2/2.5/2.6",
-"name": "Tivi Sport v.1.5 all",
+"name": "Tivi Sport v.1.0.8 all",
 "type": "deb",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/TiviSport_1.0.5_all.deb"
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/TiviSport_1.0.8_all.deb"
 },
 {
 "section": "Plugins OE2.2/2.5/2.6",
@@ -4705,9 +4705,9 @@
 },
 {
 "section": "Sport Tools",
-"name": "TiviSport v.1.6-r0 all",
+"name": "TiviSport v.1.0.8-r0 all",
 "type": "ipk",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_sport/TiviSport_1.0.6_all.ipk"
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_sport/TiviSport_1.0.8_all.ipk"
 },
 {
 "section": "Sport Tools",

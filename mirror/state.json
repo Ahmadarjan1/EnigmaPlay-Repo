@@ -67,8 +67,8 @@
 },
 "gh/Belfagor2005/upload/fill/addons_2024.xml": {
 "date": "2026-12-09",
-"sha256": "5cc5b21fa593c697107fdeb79fdea7cdd00f14e4ce8abcea6bb8c29640e3f6c0",
-"size": 339514
+"sha256": "f080534060b536992a3fac79c0978a4116104b2b811b275104bfafb919526b38",
+"size": 339518
 },
 "gh/Belfagor2005/upload/fill/info.txt": {
 "date": "2026-10-09",
@@ -6845,6 +6845,11 @@
 "sha256": "d5c0546c07aca63fec72ff9b33417862b25f4fc16778527ba6dff069f3e4ee66",
 "size": 1755698
 },
+"gh/Belfagor2005/upload/oe2.0/plugin_sport/TiviSport_1.0.8_all.ipk": {
+"date": "2026-12-09",
+"sha256": "11be078f3e0eb6092d8a2dfed86b2ce8d8d596eaa722e11340947b2967ab401d",
+"size": 4023204
+},
 "gh/Belfagor2005/upload/oe2.0/plugin_sport/enigma2-plugin-extensions-eurojackpot_201011_all.ipk": {
 "date": "2026-10-09",
 "sha256": "c174a834e99a8461710bde7dd8105a4fd7a86bc26c86f4df3679dd65344496eb",
@@ -8635,6 +8640,11 @@
 "sha256": "d9d0b806562b45e6d26e709c54b21e54d600bdbfd5156796c0580ded54a8e9b8",
 "size": 1753596
 },
+"gh/Belfagor2005/upload/oe2.5/varius/TiviSport_1.0.8_all.deb": {
+"date": "2026-12-09",
+"sha256": "11be078f3e0eb6092d8a2dfed86b2ce8d8d596eaa722e11340947b2967ab401d",
+"size": 4023204
+},
 "gh/Belfagor2005/upload/oe2.5/varius/barryallen_14.4_all.deb": {
 "date": "2026-10-09",
 "sha256": "f2a37edac52a6249d50c759e5f7df9a66ff8986e7210996cc559a8f1a20ad649",
@@ -9741,13 +9751,13 @@
 "size": 5103
 }
 },
-"last_run": "2026-12-09 15:06",
+"last_run": "2026-12-09 16:14",
 "pending_uploads": 1,
 "repos": {
 "gh/Belfagor2005/upload": {
 "branch": "main",
 "checked": "2026-12-09",
-"files": 1948,
+"files": 1950,
 "upstream": "ok"
 }
 }

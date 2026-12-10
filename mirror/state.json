@@ -66,9 +66,9 @@
 "size": 772
 },
 "gh/Belfagor2005/upload/fill/addons_2024.xml": {
-"date": "2026-12-09",
-"sha256": "f080534060b536992a3fac79c0978a4116104b2b811b275104bfafb919526b38",
-"size": 339518
+"date": "2026-12-10",
+"sha256": "5742c9ddbd145575bc8e4c4152c917c18a9fa740f17ba1dc17633cbeb9acfdd7",
+"size": 335840
 },
 "gh/Belfagor2005/upload/fill/info.txt": {
 "date": "2026-10-09",
@@ -6105,6 +6105,11 @@
 "sha256": "82bca06dffbbd618a258fece8b6b425d34a825bbe410ccddbb767e4c5fd97d3f",
 "size": 6870
 },
+"gh/Belfagor2005/upload/oe2.0/plugin_picon/enigma2-plugin-extensions-piconremover_0.1-r4-20261209_all.ipk": {
+"date": "2026-12-10",
+"sha256": "31061899895a5f8f148d4c49aa61171abf8a4fef9df7989e51851cbd46eba07a",
+"size": 13090
+},
 "gh/Belfagor2005/upload/oe2.0/plugin_picon/enigma2-plugin-extensions-piconsupdater_0.3.7.5_all.ipk": {
 "date": "2026-10-09",
 "sha256": "79842fed11909ca881c31d9ad9dead84d21493f7b0b95d8541744ef1b1591646",
@@ -9550,6 +9555,26 @@
 "sha256": "de9aaf824b15a7bb53f22081396e81b134cc12e534d72bf04af5ca232f9eccc5",
 "size": 59104
 },
+"gh/Belfagor2005/upload/oe2.5/varius/enigma2-plugin-extensions-youtube_1+git1078+adb94bf-r0-Mod-RAED.deb": {
+"date": "2026-12-10",
+"sha256": "d52e452b029c1ba8aa7f8cff3f892485efe8b18bfeac6a18242980bf71699a35",
+"size": 110890
+},
+"gh/Belfagor2005/upload/oe2.5/varius/enigma2-plugin-extensions-youtube_2024.12.01-Beta-mod. AMIN_all.deb": {
+"date": "2026-12-10",
+"sha256": "dc963aeed1a951a1d92a1f7cd3135849d7e1bb88583f518b15149196c618f36c",
+"size": 94306
+},
+"gh/Belfagor2005/upload/oe2.5/varius/enigma2-plugin-extensions-youtube_DreamOS-plus-minitv-git1172-r0.0-Mod-Petry_all.deb": {
+"date": "2026-12-10",
+"sha256": "46f616022a1e085d20b2ebdff05034c0b5e021519dc14975aa10f7b3dbd96656",
+"size": 126994
+},
+"gh/Belfagor2005/upload/oe2.5/varius/enigma2-plugin-extensions-youtube_dreamOS-v1-beta-2023.06.19_all.deb": {
+"date": "2026-12-10",
+"sha256": "e59ffabd9bf73ead940d9825e90a6053252d0d10325d9dd3e590b5d87ea08c9e",
+"size": 82050
+},
 "gh/Belfagor2005/upload/oe2.5/varius/enigma2-plugin-glasssysutil_12.12_all.deb": {
 "date": "2026-10-09",
 "sha256": "85e5258e34d19baee985ab331ffdbbd783f9aa64e98a77a601b078649d5a39f4",
@@ -9751,13 +9776,13 @@
 "size": 5103
 }
 },
-"last_run": "2026-12-10 10:13",
+"last_run": "2026-12-10 11:23",
 "pending_uploads": 1,
 "repos": {
 "gh/Belfagor2005/upload": {
 "branch": "main",
 "checked": "2026-12-10",
-"files": 1950,
+"files": 1955,
 "upstream": "ok"
 }
 }

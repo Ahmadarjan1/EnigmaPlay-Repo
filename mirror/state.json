@@ -3057,13 +3057,13 @@
 },
 "gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-raiplay_2.0_all.deb": {
 "date": "2026-12-11",
-"sha256": "cf9bf55e01f9e5a88d8627b70eef0b9d7dfcaf38b7a3a8b874a3cab11ef5b836",
-"size": 6764316
+"sha256": "00933427dd24bb0b6ce0503ebc5173f34b1e368ad383a5eab6c84fb966eb2b34",
+"size": 6212512
 },
 "gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-raiplay_2.0_all.ipk": {
 "date": "2026-12-11",
-"sha256": "e946c5b0e8b138a0b198264a94986fc5f27c3fe014bc113eb9acf9964bedc3d8",
-"size": 7219862
+"sha256": "ba980e29ce2aa5f14b881df96e2b78242fc511e8e1e5dd1d4aa36836ae53c427",
+"size": 6413720
 },
 "gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-rsilive_1.0_all.deb": {
 "date": "2026-10-09",
@@ -9861,7 +9861,7 @@
 "size": 5842
 }
 },
-"last_run": "2026-12-11 19:57",
+"last_run": "2026-12-11 21:06",
 "pending_uploads": 1,
 "repos": {
 "gh/Belfagor2005/upload": {

@@ -67,7 +67,7 @@
 },
 "gh/Belfagor2005/upload/fill/addons_2024.xml": {
 "date": "2026-12-11",
-"sha256": "f9b663ac12ce7db9f0990771f0744bce835cb0ca6758597fb796f29eb892db9b",
+"sha256": "b2a654c0d6f9d934d6bed293089e99bc0e5a936a771ac5fa86085a0d21040fb0",
 "size": 336332
 },
 "gh/Belfagor2005/upload/fill/info.txt": {
@@ -4700,6 +4700,11 @@
 "sha256": "cb80cf07cdb75afb512383d74fb388d89a58f939ad3b6cbe1b242fc754f41e5d",
 "size": 14124334
 },
+"gh/Belfagor2005/upload/oe2.0/plugin_emulator/allbox/enigma2-plugin-softcams-oscam-emu-pcsc-levi45_12073-803_all.ipk": {
+"date": "2026-12-11",
+"sha256": "55b8246edc1449840ffa564112d4126dea6ee26c800e91ed4e3c38db6015595d",
+"size": 14569272
+},
 "gh/Belfagor2005/upload/oe2.0/plugin_emulator/allbox/enigma2-plugin-softcams-oscam-icam-py2_11777-emu-r801_all.ipk": {
 "date": "2026-10-09",
 "sha256": "9fbbbf07c4a7d2a1d9b1d1578ea04eb0e876bd9b54cb1e81b414b6a3dbbb1ea6",
@@ -8275,6 +8280,11 @@
 "sha256": "89afa52ad34b8df30a88f9ed275a3017aa041ccc2cdff0cb8ba0234adee0707b",
 "size": 6871388
 },
+"gh/Belfagor2005/upload/oe2.5/Emulators/Allbox/enigma2-plugin-softcams-oscam-emu-pcsc-levi45_12073-803_all.deb": {
+"date": "2026-12-11",
+"sha256": "75d802140ff58441f02a7854a12506052c21702f808b2532255daaa1fb117408",
+"size": 6752048
+},
 "gh/Belfagor2005/upload/oe2.5/Emulators/Allbox/enigma2-plugin-softcams-oscam-osdreambox_11.719.deb": {
 "date": "2026-10-09",
 "sha256": "358bb446533a7691bcf87eaea9103b2021095956f03e37af1a7358c1fe5a0eea",
@@ -9821,13 +9831,13 @@
 "size": 5842
 }
 },
-"last_run": "2026-12-11 17:40",
+"last_run": "2026-12-11 18:50",
 "pending_uploads": 1,
 "repos": {
 "gh/Belfagor2005/upload": {
 "branch": "main",
 "checked": "2026-12-11",
-"files": 1964,
+"files": 1966,
 "upstream": "ok"
 }
 }

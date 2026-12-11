@@ -9816,12 +9816,12 @@
 "size": 2746
 },
 "gh/Belfagor2005/upload/scripts/sync_package.py": {
-"date": "2026-10-09",
-"sha256": "e26284bee8c45be710aa01e86a29911b1ab4a9d8bef669c51fdae37340bfcce5",
-"size": 5103
+"date": "2026-12-11",
+"sha256": "8f4040b65c2e370b861882adddf5c58cee8500c2e45be5daa52fb4e17e9dd041",
+"size": 5842
 }
 },
-"last_run": "2026-12-11 16:33",
+"last_run": "2026-12-11 17:40",
 "pending_uploads": 1,
 "repos": {
 "gh/Belfagor2005/upload": {

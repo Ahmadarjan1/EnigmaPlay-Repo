@@ -67,8 +67,8 @@
 },
 "gh/Belfagor2005/upload/fill/addons_2024.xml": {
 "date": "2026-12-12",
-"sha256": "34c54fca03b5cc0f04cbab4733d2bd1f3160df270d651e2fa8d6d0ba27323424",
-"size": 336329
+"sha256": "19f7d009bf6f6c9746e8b87c814390dd9b0fce428185fb81f5e23fe9c5070a15",
+"size": 336325
 },
 "gh/Belfagor2005/upload/fill/info.txt": {
 "date": "2026-10-09",
@@ -2799,6 +2799,16 @@
 "date": "2026-12-11",
 "sha256": "3c5703de56fc724eb7832fdf049024ce261695f4270c5357f0cb5b896f246f38",
 "size": 9123666
+},
+"gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-heade2_0.1.4_all.deb": {
+"date": "2026-12-12",
+"sha256": "89231087251263a4b7a40b65e21e8c2dd008ad8febcfc221b40995ad9dd54347",
+"size": 3658956
+},
+"gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-heade2_0.1.4_all.ipk": {
+"date": "2026-12-12",
+"sha256": "46bd04567810ba6f7b3dd2ded68057eccb602c7a62b13e9cfc18b16a1dfae7fa",
+"size": 5960518
 },
 "gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-heavyr_1.0_all.deb": {
 "date": "2026-10-09",
@@ -9871,13 +9881,13 @@
 "size": 5842
 }
 },
-"last_run": "2026-12-12 13:54",
+"last_run": "2026-12-12 15:02",
 "pending_uploads": 1,
 "repos": {
 "gh/Belfagor2005/upload": {
 "branch": "main",
 "checked": "2026-12-12",
-"files": 1974,
+"files": 1976,
 "upstream": "ok"
 }
 }

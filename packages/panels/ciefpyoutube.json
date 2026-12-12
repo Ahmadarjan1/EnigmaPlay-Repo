@@ -2,8 +2,8 @@
   "id": "ciefpyoutube",
   "name": "CiefpYouTube",
   "category": "panels",
-  "version": "2.8",
-  "updated": "2026-12-07",
+  "version": "2.9",
+  "updated": "2026-12-12",
   "description": "بانل تسطيب إضافات",
   "python": [
     "2",
@@ -19,10 +19,14 @@
   "downloads": [
     {
       "type": "sh",
-      "file": "files/ciefpyoutube/2.8/installer.sh"
+      "file": "files/ciefpyoutube/2.9/installer.sh"
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-12",
+      "text": "2.9 - تحديث تلقائي من مصدر المطوّر (ciefp/CiefpYouTube)"
+    },
     {
       "date": "2026-12-07",
       "text": "2.8 - تحديث تلقائي من مصدر المطوّر (ciefp/CiefpYouTube)"
@@ -74,7 +78,7 @@
     "version_file": "usr/lib/enigma2/python/Plugins/Extensions/CiefpYouTube/plugin.py",
     "version_regex": "(?i)(?:version\\s*[=:]\\s*[\"']?v?|\\bv)([0-9]+\\.[0-9]+(?:\\.[0-9]+)?)\\b"
   },
-  "updated_at": 1796687563,
+  "updated_at": 1797039519,
   "author": "ciefp",
   "developer": "ciefp",
   "telnet": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/ciefp/CiefpYouTube/main/installer.sh -O - | /bin/sh",

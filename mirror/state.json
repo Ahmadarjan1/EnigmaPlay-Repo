@@ -67,7 +67,7 @@
 },
 "gh/Belfagor2005/upload/fill/addons_2024.xml": {
 "date": "2026-12-12",
-"sha256": "19f7d009bf6f6c9746e8b87c814390dd9b0fce428185fb81f5e23fe9c5070a15",
+"sha256": "972fc5d97d7e8ab6b18c94a44b8638c1821502a11e7797d4a0f792c70d32f192",
 "size": 336325
 },
 "gh/Belfagor2005/upload/fill/info.txt": {
@@ -2350,6 +2350,16 @@
 "sha256": "bc119c5fdbed81191550576689e5a9cf3438627bafdd264b4c9f4e1514ef025e",
 "size": 4297136
 },
+"gh/Belfagor2005/upload/oe2.0/kiddac/enigma2-plugin-extensions-bouquetmakerxtream_1.83.20261211_all.deb": {
+"date": "2026-12-12",
+"sha256": "6dbb1a132560b6894ad43580bdaf4e42670ce58ee24e170de228f7003614fe1b",
+"size": 3988460
+},
+"gh/Belfagor2005/upload/oe2.0/kiddac/enigma2-plugin-extensions-bouquetmakerxtream_1.83.20261211_all.ipk": {
+"date": "2026-12-12",
+"sha256": "ee9a5ed4c737ce0d12ff73388a3aed781a4fe3720e6244589ea4b1c8dce1c84b",
+"size": 4313574
+},
 "gh/Belfagor2005/upload/oe2.0/kiddac/enigma2-plugin-extensions-e2piconizer_1.25.20231110_all.ipk": {
 "date": "2026-10-09",
 "sha256": "39e6a646a761ee670dead5e48f4f9605488428134d03b17a0e82640058f277f1",
@@ -2499,6 +2509,16 @@
 "date": "2026-11-05",
 "sha256": "13bbb9720eba7c6ed60362c6b254c86fd57c989812db5b23f18848b2606ea112",
 "size": 8319428
+},
+"gh/Belfagor2005/upload/oe2.0/kiddac/enigma2-plugin-extensions-xstreamity_5.76.20261208_all.ipk": {
+"date": "2026-12-12",
+"sha256": "054841b07d4bca0c18388e176e14300631625625b6d97c4945e3006835d350cc",
+"size": 8798590
+},
+"gh/Belfagor2005/upload/oe2.0/kiddac/enigma2-plugin-extensions-xstreamity_5.76_20261208_all.deb": {
+"date": "2026-12-12",
+"sha256": "37cba8a55bebe09455ab730764370f0c335bdc2a318224e15f451d62beeef9dd",
+"size": 8319900
 },
 "gh/Belfagor2005/upload/oe2.0/kiddac/enigma2-plugin-skincomponents-kiddac-shared-skin_1.14_all.ipk": {
 "date": "2026-10-09",
@@ -9881,13 +9901,13 @@
 "size": 5842
 }
 },
-"last_run": "2026-12-12 16:10",
+"last_run": "2026-12-12 17:18",
 "pending_uploads": 1,
 "repos": {
 "gh/Belfagor2005/upload": {
 "branch": "main",
 "checked": "2026-12-12",
-"files": 1976,
+"files": 1980,
 "upstream": "ok"
 }
 }

@@ -47,8 +47,8 @@
 },
 "gh/Belfagor2005/upload/GitHub_upload_oe2.0.txt": {
 "date": "2026-12-13",
-"sha256": "00bb9eeb2b204c7190f34ef1d75fc72e977685aca2221566e70377e11b0e5867",
-"size": 96642
+"sha256": "795d1d677a544b6800f57712f09e95f07eaa672c181fffb967dfd18a74fdf7df",
+"size": 96644
 },
 "gh/Belfagor2005/upload/GitHub_upload_oe2.5.txt": {
 "date": "2026-11-20",
@@ -67,8 +67,8 @@
 },
 "gh/Belfagor2005/upload/fill/addons_2024.xml": {
 "date": "2026-12-13",
-"sha256": "bb63264038043945d904ca33e40472cfb16cd23d0f05b414677a377692dcd379",
-"size": 336325
+"sha256": "a8a5e81e4563820abdf9499b65faae2f87368e605c7c1c556631ace49bdbfbfc",
+"size": 336329
 },
 "gh/Belfagor2005/upload/fill/info.txt": {
 "date": "2026-10-09",
@@ -879,6 +879,11 @@
 "date": "2026-12-12",
 "sha256": "da32a3f98e7c907c1c0c95641b8d15368375cd708424ac03fe977565d95a87f2",
 "size": 22084122
+},
+"gh/Belfagor2005/upload/oe2.0/Skins_Oebased/enigma2-plugin-skins-fullhdglass_1.0.142_all.ipk": {
+"date": "2026-12-13",
+"sha256": "3a688d7465f3205c9cb0dcb0cc7d40fdf616c502a466bbef78d45369d43cd33b",
+"size": 23318712
 },
 "gh/Belfagor2005/upload/oe2.0/Skins_Oebased/enigma2-plugin-skins-fullhdglass_1.0.65_all.ipk": {
 "date": "2026-11-03",
@@ -5680,6 +5685,11 @@
 "sha256": "f15b5edf2a3040b1d46fe9fe2f7f2d51b6b2a60c5fc879a29d5c5c2f7905a9ee",
 "size": 25174
 },
+"gh/Belfagor2005/upload/oe2.0/plugin_iptv/enigma2-plugin-extensions-iptv-org-playlists_1.2.0_all.ipk": {
+"date": "2026-12-13",
+"sha256": "00167d606cbec38b1bb16d67935585aaca9fe9823e182a7332606f3f1491231d",
+"size": 71518
+},
 "gh/Belfagor2005/upload/oe2.0/plugin_iptv/enigma2-plugin-extensions-iptvarchive_2.0.91_all.ipk": {
 "date": "2026-10-09",
 "sha256": "b51a3ff0fe6fb724d89fcacc034666cae549a59c79dc90c6e76ed17222bac6cf",
@@ -9931,13 +9941,13 @@
 "size": 5842
 }
 },
-"last_run": "2026-12-13 12:21",
+"last_run": "2026-12-13 13:27",
 "pending_uploads": 1,
 "repos": {
 "gh/Belfagor2005/upload": {
 "branch": "main",
 "checked": "2026-12-13",
-"files": 1986,
+"files": 1988,
 "upstream": "ok"
 }
 }

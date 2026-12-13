@@ -2,8 +2,8 @@
   "id": "ciefpeasysetup",
   "name": "CiefpEasySetup",
   "category": "panels",
-  "version": "3.4",
-  "updated": "2026-12-03",
+  "version": "3.5",
+  "updated": "2026-12-13",
   "description": "بانل تسطيب إضافات",
   "python": [
     "2",
@@ -17,10 +17,14 @@
   "downloads": [
     {
       "type": "sh",
-      "file": "files/ciefpeasysetup/3.4/installer.sh"
+      "file": "files/ciefpeasysetup/3.5/installer.sh"
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-13",
+      "text": "3.5 - تحديث تلقائي من مصدر المطوّر (ciefp/CiefpEasySetup)"
+    },
     {
       "date": "2026-12-03",
       "text": "3.4 - تحديث تلقائي من مصدر المطوّر (ciefp/CiefpEasySetup)"
@@ -72,5 +76,5 @@
       "description": "CiefpEasySetup - plugin for automatic installation of various plugins"
     }
   },
-  "updated_at": 1796326817
+  "updated_at": 1797202625
 }

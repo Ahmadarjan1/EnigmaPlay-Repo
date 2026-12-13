@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated": "2026-12-12T01:38:39Z",
+ "generated": "2026-12-13T22:57:16Z",
  "repo": "Ahmadarjan1/EnigmaPlay-Repo",
  "categories": [
   {
@@ -1690,16 +1690,20 @@
    "id": "ciefp-plugins",
    "category": "panels",
    "name": "Ciefp-plugins",
-   "version": "4.8",
+   "version": "4.9",
    "description": "بانل تسطيب اضافات خاصة ببافل سييف",
-   "updated": "11.11.2026",
-   "updated_ts": 1794410726,
+   "updated": "13.12.2026",
+   "updated_ts": 1797202623,
    "status_codes": [
     "Pan"
    ],
-   "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ciefp-plugins/4.8/installer.sh",
+   "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ciefp-plugins/4.9/installer.sh",
    "host": "github",
    "changelog": [
+    [
+     "13.12.2026",
+     "4.9 - تحديث تلقائي من مصدر المطوّر (ciefp/CiefpPlugins)"
+    ],
     [
      "11.11.2026",
      "4.8 - تحديث تلقائي من مصدر المطوّر (ciefp/CiefpPlugins)"
@@ -1738,13 +1742,13 @@
    "downloads": [
     {
      "type": "sh",
-     "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ciefp-plugins/4.8/installer.sh",
+     "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ciefp-plugins/4.9/installer.sh",
      "sha256": "051fd93e048fc0f184e6788684c14d321c003e1e2f05ef6549353c496965c68d",
      "size": 3129,
      "mirrors": [
       {
        "type": "sh",
-       "url": "https://github.com/Ahmadarjan1/EnigmaPlay-Repo/raw/main/files/ciefp-plugins/4.8/installer.sh",
+       "url": "https://github.com/Ahmadarjan1/EnigmaPlay-Repo/raw/main/files/ciefp-plugins/4.9/installer.sh",
        "sha256": "051fd93e048fc0f184e6788684c14d321c003e1e2f05ef6549353c496965c68d"
       }
      ]
@@ -2021,16 +2025,20 @@
    "id": "ciefpeasysetup",
    "category": "panels",
    "name": "CiefpEasySetup",
-   "version": "3.4",
+   "version": "3.5",
    "description": "بانل تسطيب إضافات",
-   "updated": "03.12.2026",
-   "updated_ts": 1796326817,
+   "updated": "13.12.2026",
+   "updated_ts": 1797202625,
    "status_codes": [
     "Pan"
    ],
-   "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ciefpeasysetup/3.4/installer.sh",
+   "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ciefpeasysetup/3.5/installer.sh",
    "host": "github",
    "changelog": [
+    [
+     "13.12.2026",
+     "3.5 - تحديث تلقائي من مصدر المطوّر (ciefp/CiefpEasySetup)"
+    ],
     [
      "03.12.2026",
      "3.4 - تحديث تلقائي من مصدر المطوّر (ciefp/CiefpEasySetup)"
@@ -2069,13 +2077,13 @@
    "downloads": [
     {
      "type": "sh",
-     "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ciefpeasysetup/3.4/installer.sh",
+     "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ciefpeasysetup/3.5/installer.sh",
      "sha256": "f5154f5f55b1478da7cffc5f1c9bc874dc918e6ca93a7d6eb0746f51aa8d6320",
      "size": 2666,
      "mirrors": [
       {
        "type": "sh",
-       "url": "https://github.com/Ahmadarjan1/EnigmaPlay-Repo/raw/main/files/ciefpeasysetup/3.4/installer.sh",
+       "url": "https://github.com/Ahmadarjan1/EnigmaPlay-Repo/raw/main/files/ciefpeasysetup/3.5/installer.sh",
        "sha256": "f5154f5f55b1478da7cffc5f1c9bc874dc918e6ca93a7d6eb0746f51aa8d6320"
       }
      ]
@@ -2600,16 +2608,20 @@
    "id": "ciefpplugins",
    "category": "panels",
    "name": "CiefpPlugins",
-   "version": "4.8",
+   "version": "4.9",
    "description": "بانل تسطيب اضافات خاصة ببافل سييف",
-   "updated": "11.11.2026",
-   "updated_ts": 1794410729,
+   "updated": "13.12.2026",
+   "updated_ts": 1797202628,
    "status_codes": [
     "Pan"
    ],
-   "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ciefpplugins/4.8/installer.sh",
+   "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ciefpplugins/4.9/installer.sh",
    "host": "github",
    "changelog": [
+    [
+     "13.12.2026",
+     "4.9 - تحديث تلقائي من مصدر المطوّر (ciefp/CiefpPlugins)"
+    ],
     [
      "11.11.2026",
      "4.8 - تحديث تلقائي من مصدر المطوّر (ciefp/CiefpPlugins)"
@@ -2648,13 +2660,13 @@
    "downloads": [
     {
      "type": "sh",
-     "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ciefpplugins/4.8/installer.sh",
+     "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ciefpplugins/4.9/installer.sh",
      "sha256": "051fd93e048fc0f184e6788684c14d321c003e1e2f05ef6549353c496965c68d",
      "size": 3129,
      "mirrors": [
       {
        "type": "sh",
-       "url": "https://github.com/Ahmadarjan1/EnigmaPlay-Repo/raw/main/files/ciefpplugins/4.8/installer.sh",
+       "url": "https://github.com/Ahmadarjan1/EnigmaPlay-Repo/raw/main/files/ciefpplugins/4.9/installer.sh",
        "sha256": "051fd93e048fc0f184e6788684c14d321c003e1e2f05ef6549353c496965c68d"
       }
      ]
@@ -3053,16 +3065,20 @@
    "id": "ciefpsettingspanel",
    "category": "panels",
    "name": "CiefpsettingsPanel",
-   "version": "7.4",
+   "version": "7.5",
    "description": "بانل تسطيب اضافات",
-   "updated": "11.11.2026",
-   "updated_ts": 1794410731,
+   "updated": "13.12.2026",
+   "updated_ts": 1797202630,
    "status_codes": [
     "Pan"
    ],
-   "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ciefpsettingspanel/7.4/installer.sh",
+   "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ciefpsettingspanel/7.5/installer.sh",
    "host": "github",
    "changelog": [
+    [
+     "13.12.2026",
+     "7.5 - تحديث تلقائي من مصدر المطوّر (ciefp/CiefpsettingsPanel)"
+    ],
     [
      "11.11.2026",
      "7.4 - تحديث تلقائي من مصدر المطوّر (ciefp/CiefpsettingsPanel)"
@@ -3097,13 +3113,13 @@
    "downloads": [
     {
      "type": "sh",
-     "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ciefpsettingspanel/7.4/installer.sh",
+     "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ciefpsettingspanel/7.5/installer.sh",
      "sha256": "65c49a9f0e42c215ec4d5224d3599220fa9058c7b4dc76c04bb234ffed9806fc",
      "size": 3166,
      "mirrors": [
       {
        "type": "sh",
-       "url": "https://github.com/Ahmadarjan1/EnigmaPlay-Repo/raw/main/files/ciefpsettingspanel/7.4/installer.sh",
+       "url": "https://github.com/Ahmadarjan1/EnigmaPlay-Repo/raw/main/files/ciefpsettingspanel/7.5/installer.sh",
        "sha256": "65c49a9f0e42c215ec4d5224d3599220fa9058c7b4dc76c04bb234ffed9806fc"
       }
      ]
@@ -4240,16 +4256,20 @@
    "id": "ciefsettingspanel",
    "category": "panels",
    "name": "Ciefsettingspanel",
-   "version": "7.4",
+   "version": "7.5",
    "description": "بانل تسطيب اضافات",
-   "updated": "11.11.2026",
-   "updated_ts": 1794410735,
+   "updated": "13.12.2026",
+   "updated_ts": 1797202635,
    "status_codes": [
     "Pan"
    ],
-   "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ciefsettingspanel/7.4/installer.sh",
+   "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ciefsettingspanel/7.5/installer.sh",
    "host": "github",
    "changelog": [
+    [
+     "13.12.2026",
+     "7.5 - تحديث تلقائي من مصدر المطوّر (ciefp/CiefpsettingsPanel)"
+    ],
     [
      "11.11.2026",
      "7.4 - تحديث تلقائي من مصدر المطوّر (ciefp/CiefpsettingsPanel)"
@@ -4286,13 +4306,13 @@
    "downloads": [
     {
      "type": "sh",
-     "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ciefsettingspanel/7.4/installer.sh",
+     "url": "https://raw.githubusercontent.com/Ahmadarjan1/EnigmaPlay-Repo/main/files/ciefsettingspanel/7.5/installer.sh",
      "sha256": "65c49a9f0e42c215ec4d5224d3599220fa9058c7b4dc76c04bb234ffed9806fc",
      "size": 3166,
      "mirrors": [
       {
        "type": "sh",
-       "url": "https://github.com/Ahmadarjan1/EnigmaPlay-Repo/raw/main/files/ciefsettingspanel/7.4/installer.sh",
+       "url": "https://github.com/Ahmadarjan1/EnigmaPlay-Repo/raw/main/files/ciefsettingspanel/7.5/installer.sh",
        "sha256": "65c49a9f0e42c215ec4d5224d3599220fa9058c7b4dc76c04bb234ffed9806fc"
       }
      ]
@@ -6220,6 +6240,6 @@
  "signature": {
   "alg": "ed25519",
   "key": "0081b60cc47292f388c5ea642d350b1becc0cb6b6729e22bc048af78c95b7a61",
-  "sig": "yd7qnvhOPXbdumGwwoZQl2tOO/A9VbGiLLf7SHHH9XToYlvw6cF69VWcoRAjFVDkHUYdhB/26DSXCq4EPoWdAw=="
+  "sig": "J/NNWWn/89c/FONhyhiFwvdXDf9gM+buUqCdecMMHaO6B3MO2aKDWW7dvHzqN3swJ659dU8eFRdIkLs6iPrzDg=="
  }
 }

@@ -46,9 +46,9 @@
 "size": 714
 },
 "gh/Belfagor2005/upload/GitHub_upload_oe2.0.txt": {
-"date": "2026-12-12",
-"sha256": "744d7de38d94814ebd920ae7ec0086d1deddcfc3a7e0ffc35fe75ea2a7df9534",
-"size": 96646
+"date": "2026-12-13",
+"sha256": "00bb9eeb2b204c7190f34ef1d75fc72e977685aca2221566e70377e11b0e5867",
+"size": 96642
 },
 "gh/Belfagor2005/upload/GitHub_upload_oe2.5.txt": {
 "date": "2026-11-20",
@@ -66,8 +66,8 @@
 "size": 772
 },
 "gh/Belfagor2005/upload/fill/addons_2024.xml": {
-"date": "2026-12-12",
-"sha256": "7983b24a89bcde04570fb7fd90ab1b4f2068d23ef8fefa6277bfa486689f8747",
+"date": "2026-12-13",
+"sha256": "bb63264038043945d904ca33e40472cfb16cd23d0f05b414677a377692dcd379",
 "size": 336325
 },
 "gh/Belfagor2005/upload/fill/info.txt": {
@@ -2744,6 +2744,16 @@
 "date": "2026-10-09",
 "sha256": "e3f38faed9bd8a4130211619d84e50242dd5e1652f9ccdfa40568e949e78a61d",
 "size": 810136
+},
+"gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-filmon_2.7_all.deb": {
+"date": "2026-12-13",
+"sha256": "d5b9d90f15c9f00533f5fb2ac31124cf91cece9fc69713d58db2288569ebbfe4",
+"size": 1260192
+},
+"gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-filmon_2.7_all.ipk": {
+"date": "2026-12-13",
+"sha256": "80cdec96797d537aa2b90c14bd04a5c19d0fa82b87547f939477439bb817dc02",
+"size": 1322498
 },
 "gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-foreca-one_1.3.5_all.deb": {
 "date": "2026-10-09",
@@ -9921,13 +9931,13 @@
 "size": 5842
 }
 },
-"last_run": "2026-12-13 11:14",
+"last_run": "2026-12-13 12:21",
 "pending_uploads": 1,
 "repos": {
 "gh/Belfagor2005/upload": {
 "branch": "main",
 "checked": "2026-12-13",
-"files": 1984,
+"files": 1986,
 "upstream": "ok"
 }
 }

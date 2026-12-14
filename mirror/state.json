@@ -2625,6 +2625,11 @@
 "sha256": "40f5b89f24535385d3a2843a97096a2fe515977be9772d21770bdc6fd705db2d",
 "size": 779730
 },
+"gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-astrosky_1.0_all.ipk": {
+"date": "2026-12-14",
+"sha256": "20ad492ae767f5281934c2c2abac5875a5d9f3daa90285801058b5cd7cbe2a52",
+"size": 1284286
+},
 "gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-backsncovers_1.5_all.deb": {
 "date": "2026-10-09",
 "sha256": "0652065f1dc6adefde2da12fe9563b644bb105557843f2bef0b40bfe8524cc6f",
@@ -9976,13 +9981,13 @@
 "size": 5842
 }
 },
-"last_run": "2026-12-14 14:01",
+"last_run": "2026-12-14 15:07",
 "pending_uploads": 1,
 "repos": {
 "gh/Belfagor2005/upload": {
 "branch": "main",
 "checked": "2026-12-14",
-"files": 1995,
+"files": 1996,
 "upstream": "ok"
 }
 }

@@ -3681,9 +3681,9 @@
 "size": 3074922
 },
 "gh/Belfagor2005/upload/oe2.0/other/enigma2-plugin-extensions-astronomy_1.3_r1_all.ipk": {
-"date": "2026-10-09",
-"sha256": "f5a8787c0a538894b13a021c33217f1ffecbf2fc298e3213977c42bada15bb8e",
-"size": 519586
+"date": "2026-12-14",
+"sha256": "f500e966b122b01a348200f7e5b442f8c33a2fd69f06dfd88c479b7bd2911a90",
+"size": 505846
 },
 "gh/Belfagor2005/upload/oe2.0/other/enigma2-plugin-extensions-cast-uasay_0.316_all.ipk": {
 "date": "2026-10-09",
@@ -9976,7 +9976,7 @@
 "size": 5842
 }
 },
-"last_run": "2026-12-14 09:37",
+"last_run": "2026-12-14 10:42",
 "pending_uploads": 1,
 "repos": {
 "gh/Belfagor2005/upload": {

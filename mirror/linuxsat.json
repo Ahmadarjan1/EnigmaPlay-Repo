@@ -1561,6 +1561,12 @@
 },
 {
 "section": "Lululla Zone OE2.0",
+"name": "AstroSky v.1.1 all",
+"type": "ipk",
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-astrosky_1.1_all.ipk"
+},
+{
+"section": "Lululla Zone OE2.0",
 "name": "Bouquet Updaterv.3.2.3 all",
 "type": "ipk",
 "url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-bouquetupdater_3.2.3_dev_all.ipk"
@@ -1843,9 +1849,9 @@
 },
 {
 "section": "Lululla Zone OE2.0",
-"name": "Vavoo Stream online v.1.94 all",
+"name": "Vavoo Stream online v.1.95 all",
 "type": "ipk",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-vavoo_1.94_all.ipk"
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-vavoo_1.95_all.ipk"
 },
 {
 "section": "Lululla Zone OE2.0",
@@ -2095,9 +2101,9 @@
 },
 {
 "section": "Lululla Zone OE2.2/2.5/2.6",
-"name": "Vavoo v.1.94",
+"name": "Vavoo v.1.95",
 "type": "deb",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-vavoo_1.94_all.deb"
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-vavoo_1.95_all.deb"
 },
 {
 "section": "Lululla Zone OE2.2/2.5/2.6",

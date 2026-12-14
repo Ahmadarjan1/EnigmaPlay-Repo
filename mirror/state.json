@@ -46,8 +46,8 @@
 "size": 714
 },
 "gh/Belfagor2005/upload/GitHub_upload_oe2.0.txt": {
-"date": "2026-12-13",
-"sha256": "e7ac493c2f488f327eeca0caedd28fc0157580c7a87f92d4f4876751990f408c",
+"date": "2026-12-14",
+"sha256": "d94619df43f8848091a18ff05602a4e1b8ca69d4f9150814ca18ce8a2f528e84",
 "size": 96642
 },
 "gh/Belfagor2005/upload/GitHub_upload_oe2.5.txt": {
@@ -66,9 +66,9 @@
 "size": 772
 },
 "gh/Belfagor2005/upload/fill/addons_2024.xml": {
-"date": "2026-12-13",
-"sha256": "54b2f2308b2aa6f1e39a4b0facda93e1b7abdd050429c04b43ebb1502351702b",
-"size": 336330
+"date": "2026-12-14",
+"sha256": "dd81a24bd126889488104cbda55f490faee7a0adc9fe82c91abf703538007bf0",
+"size": 336551
 },
 "gh/Belfagor2005/upload/fill/info.txt": {
 "date": "2026-10-09",
@@ -2630,6 +2630,11 @@
 "sha256": "20ad492ae767f5281934c2c2abac5875a5d9f3daa90285801058b5cd7cbe2a52",
 "size": 1284286
 },
+"gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-astrosky_1.1_all.ipk": {
+"date": "2026-12-14",
+"sha256": "cb6955602b4180491ed3e35e396221256eb40de10aacbb843662de838553a76f",
+"size": 1301822
+},
 "gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-backsncovers_1.5_all.deb": {
 "date": "2026-10-09",
 "sha256": "0652065f1dc6adefde2da12fe9563b644bb105557843f2bef0b40bfe8524cc6f",
@@ -3479,6 +3484,16 @@
 "date": "2026-12-03",
 "sha256": "81f658a61a380fc9db2e7dd9da40c64cf446738c9576241880c3f359370f75f3",
 "size": 12143892
+},
+"gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-vavoo_1.95_all.deb": {
+"date": "2026-12-14",
+"sha256": "f72d2f2f0f62eac316b72330cbeed0c0c377071bab0e57a2495601937b638532",
+"size": 7445044
+},
+"gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-vavoo_1.95_all.ipk": {
+"date": "2026-12-14",
+"sha256": "dda8ac46a06ae99b62a63a878ca63ad0404b9b7d4a1f8168b7303e68f1f746cf",
+"size": 11209654
 },
 "gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-wifimanager_1.4_all.deb": {
 "date": "2026-10-09",
@@ -9981,13 +9996,13 @@
 "size": 5842
 }
 },
-"last_run": "2026-12-14 15:07",
+"last_run": "2026-12-14 16:17",
 "pending_uploads": 1,
 "repos": {
 "gh/Belfagor2005/upload": {
 "branch": "main",
 "checked": "2026-12-14",
-"files": 1996,
+"files": 1999,
 "upstream": "ok"
 }
 }

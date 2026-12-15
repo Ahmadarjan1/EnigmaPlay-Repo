@@ -1,0 +1,41 @@
+{
+  "id": "ciefpbackup",
+  "name": "CiefpBackup",
+  "category": "extensions",
+  "version": "1.0",
+  "updated": "2026-12-15",
+  "updated_at": 1797336255,
+  "description": "CiefpBackup v1.0 - الأداة المثالية لإدارة مفاتيح واجهة برمجة التطبيقات (API Keys) والإعدادات\nالاكتشاف التلقائي:\nيقوم النظام بمسح تلقائي لجهازك للعثور على ملفات مفاتيح واجهة برمجة التطبيقات (مثل TMDB، OMDB، GROQ، SUBDL، وغيرها)\nوملفات الإعدادات (مثل قوائم التشغيل، البوابات، وملفات oscam.server) الخاصة بإضافات Ciefp أو الإضافات الشائعة الأخرى (مثل Xtreamity، EStalker، XKlass، وغيرها).\n\nقابل للتخصيص بالكامل:\nيتيح لك المحرر المدمج إضافة أسماء ملفات جديدة للبحث عنها، أو تحديد مسارات بحث إضافية،\nمما يجعل الأداة مرنة وقابلة للتكيف مع أي إضافات مستقبلية أو إعدادات مخصصة.\n\nحفظ واستعادة ذكي:\nاحفظ جميع مفاتيحك وإعداداتك بضغطة زر واحدة، واستعدها بنفس السهولة بعد تثبيت صورة (Image) جديدة للنظام.\n\nمعالجة ذكية لملفات الإعدادات:\nلن تفقد إعدادات الشبكة أو الموالف (Tuner) بعد الآن! تقوم الأداة باستخراج مفاتيح واجهة برمجة التطبيقات (API Keys) فقط من ملف الإعدادات الرئيسي لحفظها،\nكما يمكنها مسح هذه المفاتيح بأمان قبل مشاركة نسخة احتياطية من النظام، مع الحفاظ على بقية إعدادات النظام كما هي.\n\nالتصدير والاست",
+  "author": "ciefp",
+  "developer": "ciefp",
+  "python": [
+    "3"
+  ],
+  "restart": true,
+  "icon": "icons/ciefpbackup.png",
+  "screenshots": [
+    "screenshots/ciefpbackup/1.jpg",
+    "screenshots/ciefpbackup/2.jpg",
+    "screenshots/ciefpbackup/3.jpg",
+    "screenshots/ciefpbackup/4.jpg",
+    "screenshots/ciefpbackup/5.jpg"
+  ],
+  "downloads": [
+    {
+      "type": "sh",
+      "file": "files/ciefpbackup/1.0/installer.sh"
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": "1.0 - أول إصدار"
+    }
+  ],
+  "telnet": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/ciefp/CiefpBackup/main/installer.sh -O - | /bin/sh",
+  "i18n": {
+    "en": {
+      "description": "CiefpBackup v1.0 - The Ultimate API Key & Settings Manager\nAuto-Discovery: \nAutomatically scans your system to find known API key files (TMDB, OMDB, GROQ, SUBDL, etc.) \nand configuration files (playlists, portals, oscam.server) for both Ciefp plugins and popular third-party plugins (Xtreamity, EStalker, XKlass, etc.).\n\nFully Customizable: \nThe built-in editor allows you to easily add new file names to search for, or define new search paths, \nmaking the plugin adaptable to any future plugin or custom setup.\n\nSmart Save & Restore: \nSave all your keys and configs with one click. Restore them just as easily after a fresh image installation.\n\nIntelligent settings File Handling: \nNo more losing your network and tuner settings! The plugin extracts only the API keys from the main settings file for backup, \nand can safely wipe them before sharing an image backup, leaving the rest of the system untouched.\n\nUSB/HDD Export & Import: \nCreate a single backup file and store it on a USB drive or HDD."
+    }
+  }
+}

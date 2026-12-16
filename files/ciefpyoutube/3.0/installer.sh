@@ -2,8 +2,8 @@
 ##setup command=wget -q "--no-check-certificate" https://raw.githubusercontent.com/ciefp/CiefpYouTube/main/installer.sh -O - | /bin/sh
 
 ######### Only This 2 lines to edit with new version ######
-version='2.5'
-changelog='\nAdded HLS Stream playback, Thumbnail previews, Dynamic titles, Live stream support, Clear Cache option, Removed WebCam module, Fixed yt-dlp Python module import.'
+version='3.0'
+changelog='\nNEW in v3.0: Native 4K UHD (3840x2160) DASH streaming (VP9), Fast stream extraction via Taapat/Warder YouTube engine (~3s), Automatic FHD fallback when 4K VP9 unavailable, Single Play 4K + Playlist Player 4K, 4K UHD icon on mini skin, Remaining time display in playlist, Watchdog timeout with auto-skip, DASH cache for faster repeat playback, AV1 filtering (no black screen), Reworked playback menu (1.Single 2.Playlist 3-6.Download), Live channels (video + audio), Improved stability and speed.'
 ##############################################################
 
 # Check if we should skip restart (for batch installations)
@@ -26,11 +26,20 @@ else
 	OSTYPE=Dream
 fi
 
-echo ""
-echo "============================================================="
-echo "     CiefpYouTube v$version Installer"
-echo "============================================================="
-echo ""
+echo "========================================"
+echo " CiefpYouTube v3.0"
+echo "========================================"
+echo " • 4K UHD DASH streaming (VP9)"
+echo " • Fast Taapat/Warder engine (~3s)"
+echo " • Playlist Player 4K auto-next"
+echo " • Live channels (video + audio)"
+echo " • FHD fallback + AV1 filtering"
+echo "========================================"
+echo " Credits:"
+echo "  • Taapat/enigma2-plugin-youtube (GPL-2.0)"
+echo "  • WarderYouTube (GPL-2.0)"
+echo "  • Created by Ciefp © 2026"
+echo "========================================"
 
 # ============ DETEKCIJA OPENATV VERZIJE ============
 get_openatv_version() {
@@ -58,26 +67,39 @@ install_ffmpeg() {
 	fi
 }
 
-# ============ FALLBACK: yt-dlp preko pip3 ============
+# ============ FALLBACK: yt-dlp Python modul ============
 install_ytdlp_python() {
-	echo "[CiefpYouTube] Installing yt-dlp via pip3 (Python module)..."
+	echo "[CiefpYouTube] Installing yt-dlp Python module..."
 	
-	if ! command -v pip3 >/dev/null 2>&1; then
-		if [ "$OSTYPE" = "DreamOs" ]; then
-			apt-get install -y python3-pip
-		else
-			opkg install python3-pip
+	# Prvo probaj opkg (OpenATV 8.x ima python3-yt-dlp)
+	if opkg list-installed 2>/dev/null | grep -q "python3-yt-dlp"; then
+		echo "[CiefpYouTube] python3-yt-dlp already installed via opkg"
+		return 0
+	fi
+	
+	if [ "$OSTYPE" = "DreamOs" ]; then
+		apt-get update && apt-get install -y python3-yt-dlp 2>/dev/null || true
+	else
+		opkg update && opkg install python3-yt-dlp 2>/dev/null || true
+	fi
+	
+	if python3 -c "import yt_dlp" >/dev/null 2>&1; then
+		echo "[CiefpYouTube] yt-dlp Python module installed successfully (opkg)"
+		return 0
+	fi
+	
+	# Fallback na pip3 (ako postoji)
+	if command -v pip3 >/dev/null 2>&1; then
+		echo "[CiefpYouTube] Trying pip3 fallback..."
+		pip3 install --upgrade yt-dlp
+		if python3 -c "import yt_dlp" >/dev/null 2>&1; then
+			echo "[CiefpYouTube] yt-dlp Python module installed successfully (pip3)"
+			return 0
 		fi
 	fi
 	
-	pip3 install --upgrade yt-dlp
-	
-	if python3 -c "import yt_dlp" >/dev/null 2>&1; then
-		echo "[CiefpYouTube] yt-dlp Python module installed successfully"
-	else
-		echo "[CiefpYouTube] ERROR: Failed to install yt-dlp Python module!"
-		return 1
-	fi
+	echo "[CiefpYouTube] WARNING: yt-dlp Python module not installed (opkg/pip3 failed)"
+	return 1
 }
 
 # ============ INSTALACIJA yt-dlp (NIGHTLY sa GitHub-a) ============
@@ -180,21 +202,35 @@ install_deno() {
 install_ytdlp_ejs() {
 	echo "[CiefpYouTube] Installing yt-dlp-ejs (EJS challenge solver)..."
 	
-	if ! command -v pip3 >/dev/null 2>&1; then
-		if [ "$OSTYPE" = "DreamOs" ]; then
-			apt-get install python3-pip -y
-		else
-			opkg install python3-pip
+	# Prvo probaj opkg (OpenATV 8.x ima python3-yt-dlp-ejs)
+	if opkg list-installed 2>/dev/null | grep -q "python3-yt-dlp-ejs"; then
+		echo "[CiefpYouTube] python3-yt-dlp-ejs already installed via opkg"
+		return 0
+	fi
+	
+	if [ "$OSTYPE" = "DreamOs" ]; then
+		apt-get update && apt-get install -y python3-yt-dlp-ejs 2>/dev/null || true
+	else
+		opkg update && opkg install python3-yt-dlp-ejs 2>/dev/null || true
+	fi
+	
+	if python3 -c "import yt_dlp_ejs" >/dev/null 2>&1; then
+		echo "[CiefpYouTube] yt-dlp-ejs installed successfully (opkg)"
+		return 0
+	fi
+	
+	# Fallback na pip3 (ako postoji)
+	if command -v pip3 >/dev/null 2>&1; then
+		echo "[CiefpYouTube] Trying pip3 fallback..."
+		pip3 install yt-dlp-ejs --upgrade
+		if python3 -c "import yt_dlp_ejs" >/dev/null 2>&1; then
+			echo "[CiefpYouTube] yt-dlp-ejs installed successfully (pip3)"
+			return 0
 		fi
 	fi
 	
-	pip3 install yt-dlp-ejs --upgrade
-	
-	if pip3 show yt-dlp-ejs >/dev/null 2>&1; then
-		echo "[CiefpYouTube] yt-dlp-ejs installed successfully"
-	else
-		echo "[CiefpYouTube] WARNING: yt-dlp-ejs installation failed!"
-	fi
+	echo "[CiefpYouTube] WARNING: yt-dlp-ejs not installed (opkg/pip3 failed)"
+	return 1
 }
 
 # ============ KREIRANJE yt-dlp CONFIG FAJLA (KLJUČNO ZA FHD/4K) ============
@@ -330,12 +366,21 @@ echo ""
 echo "#########################################################"
 echo "#           CiefpYouTube v$version INSTALLED            #"
 echo "#                                                       #"
-echo "#  Features:                                           #"
-echo "#  - HLS Stream Playback (FHD)                         #"
-echo "#  - Thumbnail Previews                                #"
-echo "#  - Dynamic Playlist Titles                           #"
-echo "#  - Live Streams Support                              #"
-echo "#  - Clear Cache Option                                #"
+echo "#  NEW in v3.0:                                        #"
+echo "#  - 4K UHD DASH streaming (VP9)                       #"
+echo "#  - Fast Taapat/Warder engine (~3s)                   #"
+echo "#  - Auto FHD fallback if 4K VP9 unavailable           #"
+echo "#  - Single Play 4K + Playlist Player 4K               #"
+echo "#  - 4K UHD icon + remaining time in playlist          #"
+echo "#  - Watchdog timeout + DASH cache                     #"
+echo "#  - AV1 filtering + Live channels (video+audio)       #"
+echo "#  - Reworked menu: 1.Single 2.Playlist 3-6.Download   #"
+echo "#                                                       #"
+echo "#  Main Features:                                      #"
+echo "#  - Search, Shorts, Music, Trailers, News, Gaming     #"
+echo "#  - Live streams, Podcasts, User/Live channels        #"
+echo "#  - Playlist manager & configurable max results       #"
+echo "#  - 4K UHD DASH streaming (VP9)                       #"
 echo "#                                                       #"
 echo "#  Installed components:                               #"
 echo "#  - ffmpeg (video/audio merging)                      #"
@@ -343,6 +388,10 @@ echo "#  - yt-dlp NIGHTLY (stream extractor) + Python module #"
 echo "#  - Node.js/Deno (JavaScript runtime)                 #"
 echo "#  - yt-dlp-ejs (EJS challenge solver)                 #"
 echo "#  - yt-dlp config for FHD/4K                          #"
+echo "#                                                       #"
+echo "#  Credits:                                            #"
+echo "#  - Taapat/enigma2-plugin-youtube (GPL-2.0)           #"
+echo "#  - WarderYouTube (GPL-2.0)                           #"
 echo "#                                                       #"
 echo "#                  developed by ciefp                   #"
 echo "#                  .::CiefpSettings::.                  #"

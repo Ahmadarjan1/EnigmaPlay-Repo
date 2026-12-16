@@ -66,9 +66,9 @@
 "size": 772
 },
 "gh/Belfagor2005/upload/fill/addons_2024.xml": {
-"date": "2026-12-15",
-"sha256": "bc18db327b2260b54c6f78e37f58df9147a0a4c8e31eb48c83d880bbfd958f90",
-"size": 336551
+"date": "2026-12-16",
+"sha256": "690b0662026bce03b4f8ef9b789c4b3121e3b9944afa568561bad222d7624e8b",
+"size": 336552
 },
 "gh/Belfagor2005/upload/fill/info.txt": {
 "date": "2026-10-09",
@@ -2385,6 +2385,16 @@
 "sha256": "05b55a85483cd86f8a9d8e6b110ee74d4759ac9162ed10aafbf0e9e5a0b3ba9d",
 "size": 4316500
 },
+"gh/Belfagor2005/upload/oe2.0/kiddac/enigma2-plugin-extensions-bouquetmakerxtream_1.86.20261216_all.deb": {
+"date": "2026-12-16",
+"sha256": "61af6dda9618183d38dfc17d90f2bf8ab895436b7f413759386da1e3783fbd47",
+"size": 3988064
+},
+"gh/Belfagor2005/upload/oe2.0/kiddac/enigma2-plugin-extensions-bouquetmakerxtream_1.86.20261216_all.ipk": {
+"date": "2026-12-16",
+"sha256": "3ae3b29fc09504cbb5424487662ba3a75ac9f96bc1e8529f6e2ea58c25c8bc1a",
+"size": 4317114
+},
 "gh/Belfagor2005/upload/oe2.0/kiddac/enigma2-plugin-extensions-e2piconizer_1.25.20231110_all.ipk": {
 "date": "2026-10-09",
 "sha256": "39e6a646a761ee670dead5e48f4f9605488428134d03b17a0e82640058f277f1",
@@ -3831,9 +3841,9 @@
 "size": 104074
 },
 "gh/Belfagor2005/upload/oe2.0/plugin_backup/enigma2-plugin-extensions-backupsuite_3.0-r13_all.ipk": {
-"date": "2026-12-15",
-"sha256": "8433b7526d65f82e64c186c88faa81af1f7717125e9c3f2b5e0ed50b7bf83961",
-"size": 102516
+"date": "2026-12-16",
+"sha256": "e20045c73daf28ffca590e5edcef28b49f4c483bf065a53eab7b66388b0006e0",
+"size": 624242
 },
 "gh/Belfagor2005/upload/oe2.0/plugin_backup/enigma2-plugin-extensions-dbackup_2.8-r1_all.ipk": {
 "date": "2026-10-09",
@@ -10006,13 +10016,13 @@
 "size": 5842
 }
 },
-"last_run": "2026-12-16 17:33",
+"last_run": "2026-12-16 18:41",
 "pending_uploads": 1,
 "repos": {
 "gh/Belfagor2005/upload": {
 "branch": "main",
 "checked": "2026-12-16",
-"files": 2001,
+"files": 2003,
 "upstream": "ok"
 }
 }

@@ -67,8 +67,8 @@
 },
 "gh/Belfagor2005/upload/fill/addons_2024.xml": {
 "date": "2026-12-17",
-"sha256": "5ca9b3c69d71f3cefc6cacf498234127a9f811b51fd92873a871e58a1816518f",
-"size": 336552
+"sha256": "d1e6ebd9c71a9ac3bfd1196905c72002353f203842faedd02ca226f361697038",
+"size": 336789
 },
 "gh/Belfagor2005/upload/fill/info.txt": {
 "date": "2026-10-09",
@@ -6790,6 +6790,11 @@
 "sha256": "ed89bd4a4ac3b450585ff28ceb8d8a7ce263c47753f4d781f5304b4102daef86",
 "size": 128774
 },
+"gh/Belfagor2005/upload/oe2.0/plugin_settings/enigma2-plugin-extensions-cineviewsettings_1.0.0_all.ipk": {
+"date": "2026-12-17",
+"sha256": "57492bca6bd95c9dc68a5456e6098d61b0ae64bf60382caec9268b10bbb2a6f5",
+"size": 79256
+},
 "gh/Belfagor2005/upload/oe2.0/plugin_settings/enigma2-plugin-extensions-freechannels_py2-git21-735d86d-r0.0.ipk": {
 "date": "2026-10-09",
 "sha256": "61ff437a12df4be31cf6133de3a7aea7901af8b0aac2d55660efc472454f61c7",
@@ -9200,6 +9205,11 @@
 "sha256": "8043fc9045f95b888b58f5f3127d9e41f2ea1a61d840727cfa31d3702b24091f",
 "size": 1864986
 },
+"gh/Belfagor2005/upload/oe2.5/varius/enigma2-plugin-extensions-epgtranslatorng_6.30_all.deb": {
+"date": "2026-12-17",
+"sha256": "f9f3aa5b0e474f0491ef2c6e036f7566e0e3f07da27456b75e6f05396fa774b4",
+"size": 1018034
+},
 "gh/Belfagor2005/upload/oe2.5/varius/enigma2-plugin-extensions-eurojackpot_240202_all.deb": {
 "date": "2026-10-09",
 "sha256": "d6b89d2657bbb7fc85f20a3d2f0559586441b603bb8cd450bcea445dbb1faebc",
@@ -10026,13 +10036,13 @@
 "size": 5842
 }
 },
-"last_run": "2026-12-17 16:05",
+"last_run": "2026-12-17 17:13",
 "pending_uploads": 1,
 "repos": {
 "gh/Belfagor2005/upload": {
 "branch": "main",
 "checked": "2026-12-17",
-"files": 2005,
+"files": 2007,
 "upstream": "ok"
 }
 }

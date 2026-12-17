@@ -2479,9 +2479,9 @@
 },
 {
 "section": "Plugins OE2.2/2.5/2.6",
-"name": "EPG translator ng v.6.28 arm64 all",
+"name": "EPG translator ng v.6.30 all",
 "type": "deb",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-epgtranslatorng_6.28_arm64.deb"
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-epgtranslatorng_6.30_all.deb"
 },
 {
 "section": "Plugins OE2.2/2.5/2.6",

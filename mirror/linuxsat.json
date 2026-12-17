@@ -2683,9 +2683,9 @@
 },
 {
 "section": "Plugins OE2.2/2.5/2.6",
-"name": "Levi45 Addon Panel v.10.3 all",
+"name": "Levi45 Addon Panel v.10.4 all",
 "type": "deb",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-levi45-addon_10.3_all.deb"
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-levi45-addon_10.4_all.deb"
 },
 {
 "section": "Plugins OE2.2/2.5/2.6",
@@ -3457,9 +3457,9 @@
 },
 {
 "section": "Panels Addons",
-"name": "Levi45 Addon Panel v.10.3 all",
+"name": "Levi45 Addon Panel v.10.4 all",
 "type": "ipk",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_ppanel/enigma2-plugin-extensions-levi45-addon_10.3_all.ipk"
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_ppanel/enigma2-plugin-extensions-levi45-addon_10.4_all.ipk"
 },
 {
 "section": "Panels Addons",
@@ -4213,9 +4213,9 @@
 },
 {
 "section": "Softcams OE2.0",
-"name": "Oscam Icam emu pcsc levi45 12073-803 all",
+"name": "Oscam Icam emu pcsc levi45 12079-803 all",
 "type": "ipk",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_emulator/allbox/enigma2-plugin-softcams-oscam-emu-pcsc-levi45_12073-803_all.ipk"
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_emulator/allbox/enigma2-plugin-softcams-oscam-emu-pcsc-levi45_12079-803_all.ipk"
 },
 {
 "section": "Softcams OE2.0",
@@ -4345,9 +4345,9 @@
 },
 {
 "section": "Softcams OE2.2/2.5/2.6",
-"name": "Oscam Icam emu pcsc levi45 12073-803 all",
+"name": "Oscam Icam emu pcsc levi45 12079-803 all",
 "type": "deb",
-"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.5/Emulators/Allbox/enigma2-plugin-softcams-oscam-emu-pcsc-levi45_12073-803_all.deb"
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.5/Emulators/Allbox/enigma2-plugin-softcams-oscam-emu-pcsc-levi45_12079-803_all.deb"
 },
 {
 "section": "Softcams OE2.2/2.5/2.6",
@@ -5050,6 +5050,12 @@
 "name": "Device Manager 1.2 all",
 "type": "ipk",
 "url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-systemplugins-devicemanager_1.2_all.ipk"
+},
+{
+"section": "Utility Tools",
+"name": "Levi45Dmxcsa 1.0 all",
+"type": "ipk",
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-levi45dmxcsa_1.0_all.ipk"
 },
 {
 "section": "Utility Tools",
@@ -6250,6 +6256,12 @@
 "name": "Turkvod_14_PY311 all",
 "type": "ipk",
 "url": "https://github.com/Belfagor2005/upload/raw/main/oe2.0/other/enigma2-plugin-extensions-turkvod_14_PY311_all.ipk"
+},
+{
+"section": "Other OE2.2/2.5/2.6",
+"name": "Levi45Dmxcsa 1.0_all",
+"type": "deb",
+"url": "https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-levi45dmxcsa_1.0_all.deb"
 },
 {
 "section": "Other OE2.2/2.5/2.6",

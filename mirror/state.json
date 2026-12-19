@@ -66,9 +66,9 @@
 "size": 772
 },
 "gh/Belfagor2005/upload/fill/addons_2024.xml": {
-"date": "2026-12-17",
-"sha256": "ea267c6ecfdacdf695b4c1f7147ff1c8e711018d073673ca5a8d8a4f3cb7d03b",
-"size": 337249
+"date": "2026-12-19",
+"sha256": "abd5986ad5efe43fb9ef168d4a23957dfccdff86c0b4584f119cfab94e7f3459",
+"size": 337687
 },
 "gh/Belfagor2005/upload/fill/info.txt": {
 "date": "2026-10-09",
@@ -2645,6 +2645,11 @@
 "sha256": "cb6955602b4180491ed3e35e396221256eb40de10aacbb843662de838553a76f",
 "size": 1301822
 },
+"gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-astrosky_1.2_all.ipk": {
+"date": "2026-12-19",
+"sha256": "bea468e7354b9c8bfd156e25a597d5ab5e2b61edcce2ddaf8b0ea9c51d3ddf95",
+"size": 1385938
+},
 "gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-backsncovers_1.5_all.deb": {
 "date": "2026-10-09",
 "sha256": "0652065f1dc6adefde2da12fe9563b644bb105557843f2bef0b40bfe8524cc6f",
@@ -3124,6 +3129,11 @@
 "date": "2026-10-09",
 "sha256": "2dadb942eb12352df821f17f331e0058adfd62e5c267829bd5e63780374f90ea",
 "size": 477056
+},
+"gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-radaraerei_1.0.5_all.ipk": {
+"date": "2026-12-19",
+"sha256": "aa62bc13c943214a05613c92462186b875f3926fefe63915038d9430c1d67505",
+"size": 3014076
 },
 "gh/Belfagor2005/upload/oe2.0/lululla/enigma2-plugin-extensions-radiogit_1.2_all.deb": {
 "date": "2026-10-09",
@@ -5715,6 +5725,11 @@
 "sha256": "4acbca47354841531a74ead0698cdabee4ad3ebdb418e77dd103360498a416ca",
 "size": 6826984
 },
+"gh/Belfagor2005/upload/oe2.0/plugin_iptv/enigma2-plugin-extensions-e2tvplayer_1.2.0_all.ipk": {
+"date": "2026-12-19",
+"sha256": "c67d56b6df4902a8e17285dffe7fbea34e4a0fe58e89d2d34d36af1125f6dc8d",
+"size": 6855376
+},
 "gh/Belfagor2005/upload/oe2.0/plugin_iptv/enigma2-plugin-extensions-enhancedmoviecenter-5-0git20210126-all.ipk": {
 "date": "2026-10-09",
 "sha256": "5c5a3811e1071d797b5fa37377a05ba9a2eced61e4a9d9246b2a5b41bbdbfdfd",
@@ -6165,6 +6180,11 @@
 "sha256": "d5db48de33b9f9a5e46db2d90a3607db030966c40574fdf5d8bfaeefe2badfa9",
 "size": 6208102
 },
+"gh/Belfagor2005/upload/oe2.0/plugin_iptv/mediathekviewweb_mod_V1_3_r14.ipk": {
+"date": "2026-12-19",
+"sha256": "facbe6c7837b23ce5903b2f1d1ec69a8295f7ee5594ea138b6a0ca245b9372e9",
+"size": 57236
+},
 "gh/Belfagor2005/upload/oe2.0/plugin_iptv/stream-player_latest_all.ipk": {
 "date": "2026-12-05",
 "sha256": "dd029467dbd2f6ab9b2dc1c3eb5759ab200762d58655c56005b6b8f78ad0abb1",
@@ -6549,6 +6569,11 @@
 "date": "2026-10-09",
 "sha256": "fa835f7a56d20614b874539a5296c8c83b513191f26d5691722590243e7251bd",
 "size": 9332
+},
+"gh/Belfagor2005/upload/oe2.0/plugin_radio/enigma2-plugin-extensions-darkzeroradio_2.0_all.ipk": {
+"date": "2026-12-19",
+"sha256": "2f931b0ad9cd39c6db485d6379f0ad78cc2c640ee1e7dc68f4f67c94d09e189b",
+"size": 1010994
 },
 "gh/Belfagor2005/upload/oe2.0/plugin_radio/enigma2-plugin-extensions-hdfradio_2.17.8_py2_cortexa15hf-neon-vfpv4.ipk": {
 "date": "2026-10-09",
@@ -10071,15 +10096,14 @@
 "size": 5842
 }
 },
-"last_run": "2026-12-18 19:57",
-"pending_uploads": 0,
+"last_run": "2026-12-19 17:58",
+"pending_uploads": 1,
 "repos": {
 "gh/Belfagor2005/upload": {
 "branch": "main",
-"checked": "2026-12-18",
-"files": 2014,
-"unreachable_since": "2026-12-18",
-"upstream": "unreachable"
+"checked": "2026-12-19",
+"files": 2019,
+"upstream": "ok"
 }
 }
 }
